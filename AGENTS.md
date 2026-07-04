@@ -2,80 +2,101 @@
 
 ## Source Of Truth
 
-Follow the portfolio context block and the 60-day AI-native implementation playbook.
+Follow `portfolio_context.md`, the content files in `content/`, and user-provided evidence/resume files.
 
-Use repository files, future proof artifacts, resume/LinkedIn material, and user-provided screenshots as evidence. Keep unknowns as `TBD`. Do not invent URLs, artifact readiness, screenshots, resume paths, GitHub links, metrics, or ownership claims.
+Use repository files, evidence artifacts, resume/LinkedIn material, and user-provided screenshots as evidence. Keep unknowns as `TBD`. Do not invent URLs, artifact readiness, screenshots, resume paths, GitHub links, metrics, client names, task IDs, ownership claims, or architecture details.
 
-## Positioning
+## Primary Positioning
 
-The portfolio must position Tarun Trilochan Kasukurty as an AI-Native Technical Implementation / Solutions Operator.
+All website and content work must support remote Technical / Delivery Project Manager applications.
 
-Do not position him as:
+The portfolio must position Tarun Trilochan Kasukurty as a:
 
-- Software Engineer
-- Backend Engineer
-- Full-stack Engineer
-- DevOps Engineer
-- ML Engineer
-- AI Researcher
-- Generic Project Manager
+> Remote Technical / Delivery Project Manager who helps software teams deliver and stabilize complex client-facing SaaS projects through structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
 
-The working narrative is:
+## Hard Rules
 
-> I sit between business workflows and technical execution. I translate messy business or customer workflows into implementation-ready specs, lightweight automations, AI-assisted demos, delivery plans, and stakeholder-ready execution.
+- The hospitality SaaS stabilization case is the flagship real-work proof asset.
+- AI is secondary process improvement only; it must not become the main identity.
+- Public copy must sanitize private names, real client/company names, developer names, stakeholder names, task IDs, internal URLs, credentials, and sensitive architecture details.
+- Do not expose raw confidential evidence.
+- Do not frame Tarun as an AI-first PM, Prompt Engineer, Product Strategist, founder-style operator, Software Engineer, DevOps Engineer, Architect, ML Engineer, or AI Engineer.
+- Do not imply Tarun owned production code, debugging, architecture, infrastructure implementation, deployment mechanics, technical root-cause fixes, or test automation implementation.
 
-## Proof Artifacts
+## Ownership Boundaries
 
-The site should make these artifacts easy to inspect:
+Tarun owned delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, handover support, and PM operating rhythm.
 
-- SABA Technical Delivery Case Study
-- AI Support / Implementation Workflow Demo
-- Release Readiness AI Workflow Demo
-- Technical Implementation Portfolio Page or Markdown Repo
+Engineers owned production code, debugging, architecture, infrastructure implementation, deployment mechanics, technical root-cause fixes, and test automation implementation.
+
+Use interview-defensible wording such as `coordinated`, `tracked`, `sequenced`, `created visibility`, `documented`, `escalated`, `standardized`, `followed through`, `supported`, and `managed communication`.
+
+## Proof Assets
+
+The portfolio should make these easy to inspect:
+
+- Hospitality SaaS Platform Stabilization
+- Incident / RCA / Payment Reliability Coordination
+- Delivery Process, Handover & Junior PM Enablement
+- Claims Register
 - Interview Story Bank
+- Optional future AI/process-improvement demos
 
-The portfolio must separate real work experience from new AI proof demos.
-
-- SABA is technical delivery proof from real work experience, not AI implementation proof.
-- AI Support / Implementation Workflow Demo and Release Readiness AI Workflow Demo are new AI proof demos unless future evidence proves otherwise.
-- Any AI claim must clearly say whether it is past work, a current demo, or a future learning target.
-- Do not present incomplete demos as completed work, production automation, or client-delivered systems.
-
-Prioritize proof artifacts over visual polish. Portfolio work should improve hiring credibility, proof inspection, role clarity, interview defensibility, or recruiter/hiring-manager trust.
+Prioritize proof inspection, role clarity, recruiter trust, and hiring-manager confidence over visual polish.
 
 ## Claim Safety
 
-Separate what Tarun owned from what engineers owned.
+Use only verified or defensible facts from available evidence. Keep approximate metrics hedged.
 
-Use interview-defensible language. Prefer wording such as `coordinated`, `created visibility`, `mapped workflows`, `drafted specs`, `built lightweight prototype`, `designed review gates`, `supported implementation`, and `standardized workflow` when accurate.
+Allowed public-safe facts include:
 
-Avoid unsupported claims of architecture, production code ownership, infrastructure ownership, ML ownership, DevOps ownership, or engineering leadership.
+- ~25 months as primary accountable PM.
+- 240+ hotel properties.
+- 7 payment gateways.
+- 6-8 POS/PMS integrations.
+- 5+ deployment surfaces.
+- ~10 engineers at peak.
+- 2 junior PMs supported day-to-day during specific periods.
+- 300+ tracked deployment items as a defensible floor.
+- Coordinated delivery across web, mobile, dashboard, integrations, and regional rollout surfaces.
+- Coordinated incident/hotfix/RCA follow-through for payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issues.
 
-Treat these claims with caution:
+Do not use as public facts without proof:
 
-- `80% to 20% production issue reduction` is approximate.
-- `300 releases` is approximate.
-- `2,000 test cases` were coordinated, not personally written alone.
-- Playwright and API unit testing were coordinated, not personally engineered.
-- Claude Code PR review workflow was helped/coordinated, not fully owned as engineering automation.
-- Infra savings were coordinated with engineers; do not claim DevOps ownership.
-- Krazeal should not be overstated.
-- Claims such as `$1.5M influence` or `$100K ARR` must be verified or removed unless evidence exists.
+- 95% SLA.
+- 250+ recovered orders/month.
+- 85% reduction.
+- 40% incident reduction.
+- Revenue, ARR, or business-impact numbers.
+- Exact incident reduction claims.
+- Unsanitized company/client/developer/stakeholder names.
+
+## AI / Automation Rule
+
+AI/automation can appear only as a secondary process-improvement example.
+
+If mentioning AI-assisted code review, delivery automation, or future demos:
+
+- Label it as secondary.
+- State whether it is past internal process improvement, current demo, or future learning target.
+- Do not imply it was production work from the hospitality SaaS engagement unless evidence proves that.
+- Do not let it dominate the homepage, case studies, or role positioning.
 
 ## Design Expectations
 
-- The first screen must clearly show the target lane and proof direction.
-- Use a dark, dense, technical, dashboard-like, proof-first direction inspired by the supplied references, without copying them directly.
-- Make demos scannable with problem, workflow, tools, outputs, human review, test cases, failure modes, limitations, and interview walkthroughs.
+- First screen must clearly show the target lane: Remote Technical / Delivery Project Manager.
+- Use a clean, calm, recruiter-friendly, proof-first direction.
+- Make case studies scannable with context, problem, role, constraints, actions, process, outcomes, proof points, and ownership boundaries.
 - Mobile layout must be readable and must not overlap.
-- Avoid filler content, motivational fluff, and generic AI buzzwords.
+- Avoid filler content, motivational fluff, generic AI buzzwords, and flashy product-strategy framing.
 
 ## Verification
 
 Before finishing future implementation work:
 
-- Run available build, lint, and typecheck commands.
-- Verify desktop and mobile layouts.
-- Check links to resume, LinkedIn, GitHub, demos, and case studies.
-- Review changed text for overclaiming.
-- Summarize what changed and how it supports job search.
+- Run available build, lint, and typecheck commands if a stack exists.
+- Verify desktop and mobile layouts if UI exists.
+- Check resume, LinkedIn, GitHub, contact, case-study, and artifact links.
+- Review changed text for overclaiming and private detail leakage.
+- Confirm AI remains secondary.
+- Summarize what changed and how it supports remote Technical / Delivery PM applications.

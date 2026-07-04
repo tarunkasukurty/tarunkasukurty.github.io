@@ -1,64 +1,204 @@
-# SABA Technical Delivery Case Study
+# Hospitality SaaS Platform Stabilization
 
-Status: partial, needs extraction and structuring
+Status: flagship v1 case study, public-safe draft, needs artifact links.
 
-Positioning: technical delivery proof from real work experience, not AI implementation proof.
+Positioning: real-work Technical / Delivery PM proof. This is not an AI implementation case study.
 
-This case study should prove SaaS delivery, release governance, QA readiness coordination, stakeholder visibility, blocker escalation, and implementation-support judgment. It should not be framed as an AI implementation case study unless future evidence specifically supports an AI component.
+## Summary
 
-## Problem
+I was the primary accountable PM for a complex multi-tenant hospitality SaaS platform delivered by a delivery agency for a hospitality SaaS client. Over ~25 months, I coordinated delivery and stabilization across guest-facing web/PWA, mobile/staff workflows, admin/dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces.
 
-TODO: Describe the delivery, release, QA readiness, and stakeholder visibility problems using available evidence. Keep this grounded in real delivery work rather than AI proof-demo language.
+This case study shows delivery maturity under real SaaS operating pressure: release discipline, incident/RCA follow-through, stakeholder clarity, documentation, handover support, and coordination across engineering, QA, and client stakeholders.
 
 ## Context
 
-TODO: Capture the product/client context, stakeholders, delivery environment, and constraints.
+The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and POS/PMS integrations for hotel properties across multiple regions.
 
-## Workflow
+Public-safe scale:
 
-TODO: Map the release governance, QA readiness, blocker escalation, failed-review tracking, and stakeholder update workflow.
+- ~25 months as primary accountable PM.
+- 240+ hotel properties supported.
+- 7 payment gateways coordinated.
+- 6-8 POS/PMS integrations coordinated.
+- 5+ deployment surfaces.
+- Up to ~10 engineers at peak.
+- 2 junior PMs supported day-to-day during specific periods.
+- 300+ tracked deployment items as a defensible floor.
 
-## Tools Used
+## Problem
 
-TODO: List tools and systems used. Keep technical claims evidence-based and avoid implying AI implementation unless explicitly evidenced.
+The product had high operational pressure because failures could affect guest orders, payments, service requests, hotel staff workflows, and regional rollout reliability.
 
-## Tarun Owned
+The delivery environment had:
 
-TODO: Document Tarun-owned responsibilities such as coordination, visibility, release readiness, trackers, stakeholder communication, workflow mapping, and governance.
+- Multiple third-party integrations with different failure modes.
+- Payment and POS sync reliability issues.
+- Duplicate order, PWA caching/white-screen, security, and regional rollout issues.
+- Multiple deployment surfaces that needed sequencing and visibility.
+- Client stakeholders who needed structured updates instead of ad-hoc escalation noise.
+- Engineers who needed clear priorities, acceptance context, and protection from unstructured client pressure.
 
-## Engineers Owned
+## My Role
 
-TODO: Document engineering-owned responsibilities such as production code, architecture, infrastructure changes, test implementation, and deployment mechanics where applicable.
+I owned delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, and PM operating rhythm.
 
-## Outputs
+My work included:
 
-TODO: Capture concrete outputs such as release trackers, readiness updates, QA coordination artifacts, failed-review trackers, release notes, and stakeholder reports.
+- Running structured intake, triage, assignment, staging, release, and review flows.
+- Coordinating release readiness across multiple surfaces.
+- Tracking incident, hotfix, RCA, and permanent-fix follow-through.
+- Maintaining PM-mediated client communication and approval gates.
+- Translating delivery risk into clear next steps for engineering, QA, and client stakeholders.
+- Building documentation and handover material so delivery did not depend on repeated verbal context.
+- Supporting 2 junior PMs during specific periods while accountability remained with me.
 
-## Human Review Gate
+## What Engineers Owned
 
-TODO: Define where human review, sign-off, escalation, or go/no-go judgment happened.
+Engineers owned:
 
-## Test Cases
+- Production code.
+- Debugging.
+- Architecture decisions.
+- Infrastructure implementation.
+- Deployment mechanics.
+- Technical root-cause fixes.
+- Test automation implementation.
+- Code-level remediation.
 
-TODO: Add representative QA/test case coordination examples and any Playwright/API testing adoption evidence without claiming personal engineering ownership.
+I coordinated the work around those engineering responsibilities; I did not claim ownership of the technical implementation.
 
-## Failure Modes
+## Constraints
 
-TODO: List what could fail in the workflow, including missed blockers, unclear ownership, late QA issues, stakeholder misalignment, and release risk.
+- Integration-heavy SaaS environment with third-party payment and POS/PMS dependencies.
+- Guest- and payment-critical flows where production issues had immediate operational impact.
+- Multiple deployment surfaces with different release risks.
+- Regional rollout surfaces with local compatibility and localization considerations.
+- Need to keep client communication structured while engineering work stayed focused.
+- Need to scale PM execution through documentation, trackers, and junior PM enablement.
 
-## Limitations
+## Delivery System / Process
 
-TODO: Note approximations, missing proof, and boundaries around engineering/architecture ownership.
+The delivery system was built around clarity, staged movement, and follow-through:
 
-## Interview Walkthrough
+1. Intake and prioritization: client requests, bugs, incidents, and delivery work were captured in a structured tracker.
+2. Ownership clarity: tasks were assigned with accountable owners, status, priority, and next action.
+3. Staging gate: work moved through testing and staging before production release.
+4. Release coordination: deployment surfaces were sequenced and tracked separately.
+5. Incident/RCA loop: urgent issues were triaged into hotfixes, then followed by root-cause review and permanent-fix tracking.
+6. Stakeholder communication: client updates were summarized through a PM-mediated communication rhythm.
+7. Documentation and handover: workflow references, delivery notes, and checklists reduced repeated explanation and helped junior PMs operate consistently.
 
-TODO: Create a concise walkthrough Tarun can defend in interviews, including what changed, what he owned, what engineers owned, and how this technical delivery proof supports AI-Native Technical Implementation / Solutions Operator roles without claiming SABA was AI implementation work.
+## Selected Delivery Examples
 
-## Claim Safety Notes
+### Payment Reliability Coordination
 
-- Treat SABA as real-work technical delivery proof, not AI implementation proof.
-- Approx. 300 releases must remain approximate unless verified.
-- Production issue reduction from roughly 80% to around 20% must remain approximate unless verified.
-- Approx. 2,000 test cases were coordinated, not personally written alone.
-- Playwright and API unit-testing adoption were coordinated, not personally engineered.
-- Do not claim production code, architecture, infrastructure, or DevOps ownership unless future proof supports it.
+Payment callbacks could create a failure mode where a guest payment needed reconciliation against order confirmation. I initiated and coordinated a payment-status reconciliation approach across relevant gateways, worked with engineers through staging and production follow-up, and helped close the unconfirmed-paid-order failure mode.
+
+No recovery volume or percentage reduction is used publicly without proof.
+
+### POS / Order Reliability Coordination
+
+POS sync, duplicate order, and integration refresh issues required structured triage and permanent-fix follow-through. I coordinated incident intake, ownership, testing visibility, escalation, and stakeholder updates while engineers handled debugging and technical fixes.
+
+### Re-platforming Delivery Coordination
+
+The engagement included major platform transition work. I coordinated delivery sequencing, testing readiness, fallback awareness, and rollout communication around those transitions while engineers owned implementation and architecture decisions. Specific architecture details should remain sanitized unless explicitly approved.
+
+### Regional Rollout Coordination
+
+I coordinated delivery across regional rollout surfaces where compatibility, localization, and deployment timing needed careful tracking. This should be framed as delivery/rollout complexity, not product strategy ownership.
+
+## Incident / RCA Coordination
+
+I ran the delivery coordination lane around incidents and hotfixes for payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issues.
+
+The operating pattern:
+
+1. Capture the issue and stakeholder impact.
+2. Identify owner, priority, affected surface, and immediate mitigation.
+3. Coordinate engineering/QA follow-up through staging and production.
+4. Track RCA or permanent-fix work when the issue was recurring or high risk.
+5. Communicate status, risk, and next action to stakeholders.
+
+## Release / Rollout Coordination
+
+I coordinated delivery across 5+ deployment surfaces and kept release status visible through staged movement, readiness checks, and stakeholder updates.
+
+Public-safe framing:
+
+- Release discipline improved through clearer staging and review gates.
+- Stakeholder clarity improved through structured updates.
+- Recurring delivery risk was reduced through RCA follow-through and permanent-fix tracking.
+
+Do not use exact incident reduction claims without incident trend evidence.
+
+## Handover & Junior PM Enablement
+
+During specific periods, 2 junior PMs supported day-to-day delivery. I onboarded and directed them while remaining accountable for delivery outcomes.
+
+Enablement work included:
+
+- Workflow documentation.
+- Delivery references.
+- Review checklists.
+- Tracker hygiene.
+- Clear escalation and handover patterns.
+
+This shows remote-ready PM operating discipline: fewer repeated explanations, clearer handoffs, and more consistent delivery execution.
+
+## Outcomes
+
+Public-safe outcomes:
+
+- Closed a payment reconciliation failure mode.
+- Improved release discipline.
+- Standardized retry, staging, and escalation flows.
+- Improved delivery visibility.
+- Improved stakeholder clarity.
+- Improved handover and junior PM enablement.
+- Reduced repeat incidents through RCA follow-up, stated qualitatively only.
+
+Do not use unsupported numerical reductions.
+
+## What This Shows About Me
+
+This case study shows that I can:
+
+- Bring order to complex SaaS delivery.
+- Coordinate client-facing technical work without pretending to be the engineer.
+- Protect engineering focus while keeping stakeholders informed.
+- Manage release and incident pressure calmly.
+- Turn recurring failures into tracked RCA/permanent-fix follow-through.
+- Build documentation and operating rhythm that helps a distributed team move consistently.
+- Support remote Technical / Delivery PM, SaaS implementation PM, client delivery PM, release coordinator, and process-heavy product operations roles.
+
+## Public-Safe Proof Points
+
+- ~25 months as primary accountable PM.
+- 240+ hotel properties supported.
+- 7 payment gateways coordinated.
+- 6-8 POS/PMS integrations coordinated.
+- 5+ deployment surfaces.
+- ~10 engineers at peak.
+- 2 junior PMs supported during specific periods.
+- 300+ tracked deployment items as a defensible floor.
+- Delivery coordinated across web, mobile, dashboard, integrations, and regional rollout surfaces.
+- Incident/hotfix/RCA coordination across payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issues.
+
+## Claims Not Used Publicly
+
+- Real client name.
+- Real delivery company name.
+- Developer names.
+- Stakeholder names.
+- Task IDs.
+- Internal URLs.
+- Credentials.
+- Confidential architecture diagrams or sensitive architecture details.
+- 95% SLA.
+- 250+ recovered orders/month.
+- 85% reduction.
+- 40% incident reduction.
+- Any exact incident reduction claim without incident trend evidence.
+- Any revenue, ARR, or business-impact number without evidence.
+- Any claim that I owned production code, architecture, infrastructure implementation, deployment mechanics, debugging, root-cause technical fixes, or test automation implementation.

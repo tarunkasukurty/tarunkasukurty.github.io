@@ -6,162 +6,196 @@ Tarun Trilochan Kasukurty
 
 ## Primary Positioning
 
-AI-Native Technical Implementation / Solutions Operator
+Remote Technical / Delivery Project Manager
+
+## Core Positioning
+
+I help software teams deliver and stabilize complex client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
 
 ## Current Role
 
-Project Manager / Product Owner at Zethic Technologies, Bengaluru
+Project Manager / Product Owner at a delivery agency. Public copy must sanitize employer/client names unless explicitly approved.
 
 ## Years Of Experience
 
-4.5 years in IT
-
-## Compensation Targets
-
-- Target salary: INR 80k-1L/month in-hand
-- Minimum acceptable salary: INR 70k/month in-hand
-- Strategic exception: INR 60k/month only if fully remote, low workload, and useful for AI upskilling or micro-SaaS building
+4+ years in IT
 
 ## Target Roles
 
-- AI Implementation Manager
-- Technical Implementation Manager
-- Solutions Implementation Manager
-- Technical Program Manager
+- Remote Project Manager
 - Technical Project Manager
-- Product Operations
-- Release Operations
-- SaaS Implementation Manager
-- AI Workflow Automation PM
-- Technical Customer Success if implementation-heavy
-- FDE-adjacent operator roles
+- Delivery Project Manager
+- SaaS Implementation Project Manager
+- Client Delivery Project Manager
+- Release / Delivery Coordinator
+- Product Operations PM when delivery/process-heavy
 
 ## Roles To Avoid
 
-- Generic Project Manager
-- Pure Scrum Master
-- Pure support
-- Pure sales
-- Pure Product Manager without delivery fit
-- ML Product Manager
 - Software Engineer
+- Backend Engineer
+- Full-stack Engineer
 - DevOps Engineer
+- Cloud Architect
 - AWS Architect
+- ML Engineer
+- AI Engineer
+- AI-first PM
+- Prompt Engineer
+- Product Strategist
+- Founder-style operator
+- Generic Product Manager without delivery/process fit
 
 ## Primary Audience
 
-Recruiters, hiring managers, founders, and technical leaders hiring for AI implementation, SaaS implementation, product operations, technical solutions, and delivery operations roles.
+Recruiters and hiring managers screening for remote Technical PM, Delivery PM, SaaS implementation, client delivery, release coordination, and process-heavy product operations roles.
 
-## Primary Visitor Action
+## Portfolio Objective
 
-Inspect proof artifacts, download resume, view LinkedIn/GitHub, and contact Tarun for relevant roles.
+Build a clean, calm, recruiter-friendly portfolio for remote Technical / Delivery PM job applications. The portfolio should prove delivery maturity, project stabilization, stakeholder clarity, incident follow-through, documentation, release discipline, and process ownership.
+
+This is not a flashy product portfolio. This is not an AI-first portfolio. This is not a founder/product-strategy website.
+
+## Public-Safe Naming
+
+Use:
+
+- Hospitality SaaS client
+- Delivery agency
+- Global hotel platform
+- Multi-tenant hospitality platform
+- Engineering team
+- QA team
+- Client stakeholders
+- Regional rollout surfaces
+
+Do not use:
+
+- Real client name
+- Real delivery company name
+- Developer names
+- Stakeholder names
+- Task IDs
+- Internal URLs
+- Credentials
+- Confidential architecture diagrams or sensitive architecture details
 
 ## Proof Artifacts
 
-1. SABA Technical Delivery Case Study: partial, needs extraction and structuring; real work experience and technical delivery proof, not AI implementation proof
-2. AI Support / Implementation Workflow Demo: IN PROGRESS / to build during 60-day sprint; new AI proof demo, not past work experience unless separately evidenced
-3. Release Readiness AI Workflow Demo: IN PROGRESS / to build during 60-day sprint; new AI proof demo, not past work experience unless separately evidenced
-4. Interview Story Bank: needs creation
-5. Resume / LinkedIn variants: TBD
+1. Hospitality SaaS Platform Stabilization: flagship real-work case study.
+2. Incident / RCA / Payment Reliability Coordination: focused case-study outline.
+3. Delivery Process, Handover & Junior PM Enablement: focused case-study outline.
+4. Interview Story Bank: remote Technical / Delivery PM interview prep.
+5. Claims Register: public-copy safety and evidence rules.
+6. AI Support / Implementation Workflow Demo: optional future proof demo, secondary only.
+7. Release Readiness AI Workflow Demo: optional future proof demo, secondary only.
 
 ## Proof Separation Rule
 
-The portfolio must clearly separate real work experience from new AI proof demos.
+The portfolio must clearly separate real work experience from optional AI/process-improvement examples.
 
-- Real work experience: SABA delivery governance, QA readiness coordination, release controls, stakeholder visibility, failed-review tracking, and related delivery operations.
-- New AI proof demos: AI Support / Implementation Workflow Demo, Release Readiness AI Workflow Demo, and any future AI-assisted workflow prototypes.
-- Any AI claim must state whether it is past work, a current demo, or a future learning target.
-- Do not present unfinished demos as completed work or production systems.
+- Real hospitality SaaS work: technical delivery, release governance, incident/RCA coordination, stakeholder communication, documentation, rollout coordination, handover, and PM operating rhythm.
+- AI-assisted PR review / delivery automation: secondary internal process-improvement example, VERIFY scope before strong public use.
+- Future AI demos: optional portfolio demos only; do not present them as production work, client-delivered systems, or the main identity.
 
-## Strongest Evidence
+## Strongest Public-Safe Evidence
 
-- SABA release governance: approx. 300 releases, release branches, safer deployment governance, deployment-related production issues reduced from roughly 80% to around 20%
-- QA readiness: coordinated approx. 2,000 QA test cases, Playwright E2E coordination, API unit-testing adoption coordination
-- Release controls: release readiness, stakeholder visibility, blocker escalation, failed-review tracking
-- Failed-review trackers: created/managed trackers to reduce repeated failed-review cycles
-- ClickUp delivery pipelines: built delivery tracking/accountability workflows
-- AI-assisted PR review workflow: past work / VERIFY scope; helped build Claude Code PR review workflow using project-context repo; position as AI-assisted delivery/review standardization, not full automation
-- Technical fluency proof: mixed real work, current demos, and future learning targets across SaaS delivery and release governance, technical coordination and workflow diagnosis, AI workflow automation, APIs, JSON, Postman, SQL basics, ChatGPT/Codex-assisted implementation, product operations, and stakeholder communication; proof still being built
+- ~25 months as primary accountable PM for a complex hospitality SaaS engagement.
+- Coordinated delivery across web, mobile, dashboard, integrations, and regional rollout surfaces.
+- Supported a platform used across 240+ hotel properties.
+- Coordinated delivery involving 7 payment gateways and 6-8 POS/PMS integrations.
+- Managed delivery across 5+ deployment surfaces.
+- Coordinated up to ~10 engineers at peak.
+- Supported day-to-day enablement for 2 junior PMs during specific periods.
+- 300+ tracked deployment items is a defensible floor, not an exact total.
+- Ran incident/hotfix/RCA coordination for payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issues.
+- Coordinated delivery around major re-platforming transitions; keep details sanitized unless explicitly approved.
 
 ## Must Say
 
-- I translate messy business and customer workflows into implementation-ready specs, lightweight automations, AI-assisted demos, delivery plans, and stakeholder-ready execution.
-- I sit between business workflows and technical execution.
-- I am not a traditional software engineer, ML engineer, or AI researcher.
-- My strongest real-work proof is SaaS delivery, release governance, QA readiness, stakeholder coordination, and delivery operations.
-- My AI proof demos are new portfolio artifacts that show how I am applying AI-native implementation methods; they must not be blurred with past work unless evidence supports it.
+- I am a Remote Technical / Delivery Project Manager.
+- I bring structure to complex SaaS delivery environments.
+- I coordinate delivery across engineers, QA, client stakeholders, release surfaces, incidents, documentation, and handover.
+- My strongest proof is real SaaS delivery and stabilization work.
+- I owned delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, and PM operating rhythm.
+- Engineers owned production code, debugging, architecture, infrastructure implementation, deployment mechanics, technical root-cause fixes, and test automation implementation.
+- AI/automation is secondary process improvement, not the main identity.
 
 ## Must Avoid Saying
 
+- AI-Native Technical Implementation / Solutions Operator
+- AI-first PM
+- AI-first Project Manager
+- Prompt Engineer
 - AI Engineer
 - ML Engineer
 - Software Engineer
 - Backend Engineer
 - Full-stack Engineer
 - DevOps Engineer
-- AWS Architect
-- AI Researcher
-- Generic Project Manager
+- Cloud Architect
+- Product Strategist
+- Founder-style portfolio positioning
 - Owned production code
 - Owned infrastructure architecture
-- Built full automation
+- Built production automation unless evidence proves it
 - Led engineering architecture
 
 ## Claims Requiring Caution
 
-- `80% to 20% production issue reduction` is approximate.
-- `300 releases` is approximate.
-- `2,000 test cases` were coordinated, not personally written alone.
-- Playwright and API unit testing were coordinated, not personally engineered.
-- Claude Code PR review workflow was helped/coordinated, not fully owned as engineering automation.
-- Infra savings were coordinated with engineers; do not claim DevOps ownership.
-- Krazeal should not be overstated.
-- Miracle metrics like `$1.5M influence` or `$100K ARR` should be `VERIFY` or removed unless evidence exists.
-- Any AI claim must clearly say whether it refers to past work, a current demo, or a future learning target.
+- Property count correction: previous conflicting value was ~179; correct public wording is `240+ hotel properties`.
+- 300+ tracked deployment items is a defensible floor, not an exact release count.
+- 7 payment gateways and 6-8 POS/PMS integrations are allowed when framed as delivery coordination.
+- Re-platforming transitions may be mentioned only as delivery coordination; do not expose sensitive architecture details.
+- AI-assisted code review / delivery automation must stay secondary and VERIFY until scope and artifacts are reviewed.
+- Do not use 95% SLA, 250+ recovered orders/month, 85% reduction, 40% incident reduction, revenue, ARR, or exact business-impact claims without proof.
 
-## Portfolio Format
+## Final Site Map
 
-Dashboard-like technical portfolio inspired by supplied reference screenshots, with left navigation, proof cards, case studies, toolkit map, claim-safe wording, and concise recruiter/hiring-manager scan paths.
+1. Home: positioning, proof snapshot, case-study cards, delivery operating style, contact/resume links.
+2. Case Studies: three recruiter-readable case studies with ownership boundaries.
+3. Hospitality SaaS Platform Stabilization: flagship case study.
+4. Incident / RCA / Payment Reliability Coordination: focused case study.
+5. Delivery Process, Handover & Junior PM Enablement: focused case study.
+6. Delivery Operating System: release governance, incident/RCA flow, stakeholder communication, documentation, and handover.
+7. Interview Story Bank: recruiter and hiring-manager prompts.
+8. Resume / Contact: downloadable resume, LinkedIn, email, GitHub only if useful and public-safe.
 
-## Technical And Deployment Context
+## Homepage Content Summary
 
-- Tech stack: TBD after repo inspection
-- Repository path: `C:\Users\Admin\Documents\tarun-ai-native-portfolio`
-- Deployment target: likely Vercel or Netlify, TBD
-- Portfolio URL: TBD
-- Resume path: TBD
-- LinkedIn URL: TBD
-- GitHub URL: TBD
+The homepage should immediately communicate:
 
-## Reference Websites Or Screenshots
-
-Reference screenshots provided by user. Dark dashboard-like portfolio with left sidebar, metric cards, case studies, toolkit/graph section, proof-first presentation, compact right-side credibility/contact panel. Borrow structure and mood, do not copy directly.
+- Target lane: Remote Technical / Delivery Project Manager.
+- One-line value: stabilizes complex client-facing SaaS delivery through structure, release discipline, incident follow-through, documentation, and stakeholder clarity.
+- Proof snapshot: ~25 months primary PM, 240+ hotel properties, 7 payment gateways, 6-8 POS/PMS integrations, 5+ deployment surfaces, ~10 engineers at peak, 2 junior PMs supported, 300+ tracked delivery items.
+- Case-study cards: platform stabilization, incident/RCA/payment reliability, delivery process/handover.
+- Ownership boundary: Tarun coordinated delivery and PM operating rhythm; engineers owned code, architecture, infrastructure, deployments, and technical fixes.
+- AI/automation note: secondary process improvement only, not the portfolio identity.
 
 ## Visual Direction
 
-Dark, dense, technical, dashboard-like, proof-first, credible, not flashy. First screen should show target lane and proof artifacts, not a vague hero.
+Clean, calm, recruiter-friendly, proof-first, and easy to scan. Prefer a professional delivery dashboard feel over flashy product-portfolio visuals. Use compact proof cards, simple timelines, case-study summaries, and clear ownership boundaries.
 
 ## Content Tone
 
-Blunt, specific, interview-defensible, practical, proof-oriented. Avoid motivational filler and generic AI buzzwords.
+Specific, grounded, interview-defensible, recruiter-readable, and public-safe. Avoid motivational filler, generic AI buzzwords, confidential details, and engineering ownership claims.
 
-## Automation Timing
+## Technical And Deployment Context
 
-- Daily update time: TBD
-- Weekly review day: TBD
+- Tech stack: TBD; do not choose without approval.
+- Deployment target: TBD.
+- Portfolio URL: TBD.
+- Resume path: TBD.
+- LinkedIn URL: public URL exists in resume source, but confirm before site use.
+- GitHub URL: TBD.
 
-## Definition Of Done
+## Definition Of Done Before UI Build
 
-- First screen states the target lane clearly.
-- SABA case study visible or clearly marked in progress.
-- AI Support / Implementation Workflow Demo visible or marked in progress.
-- Release Readiness AI Workflow Demo visible or marked in progress.
-- Real work experience and new AI proof demos are visibly separated.
-- Each artifact includes problem, workflow, tools, outputs, human review, test cases, failure modes, limitations, and interview walkthrough where available.
-- Resume, LinkedIn, GitHub, and contact links work.
-- Text avoids unsupported engineering, ML, infra, architecture, or DevOps claims.
-- Mobile layout works.
-- Build/lint/typecheck pass where available.
-- Portfolio can support outreach.
-- Recruiter can understand the lane in 2 minutes.
-- Hiring manager can inspect proof in 7 minutes.
+- Final public-safe content approved.
+- Property count reflected as `240+ hotel properties`.
+- Resume variant selected for public use.
+- Case-study artifacts or sanitized recreations identified.
+- Private names, task IDs, URLs, and architecture details removed from public copy.
+- AI/automation downgraded to secondary process-improvement.
+- Claims register reviewed.
+- Site map and homepage content summary approved.

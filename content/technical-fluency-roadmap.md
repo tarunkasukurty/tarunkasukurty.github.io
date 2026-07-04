@@ -1,130 +1,108 @@
-# Technical Fluency Roadmap
+# Delivery PM Capability Roadmap
 
-Status: proof still being built
+Status: proof exists in real delivery work, artifacts and public-safe examples still need extraction.
 
-## Problem
+## Purpose
 
-TODO: Define the gap this roadmap closes: making technical implementation fluency visible without pretending to be a software engineer, ML engineer, DevOps engineer, or AI researcher.
+This roadmap makes Technical / Delivery PM capability visible without positioning Tarun as a software engineer, DevOps engineer, architect, product strategist, founder, or AI-first PM.
 
-## Context
+## Capability Clusters
 
-Tarun's target lane requires enough technical fluency to translate business workflows into specs, lightweight automations, AI-assisted demos, delivery plans, and stakeholder-ready execution.
+### SaaS Delivery
 
-This roadmap must separate real work experience from new AI proof demos and future learning targets.
+Status: real work experience.
 
-## Skill Clusters
+- Coordinating delivery across web, mobile, dashboard, integrations, and regional rollout surfaces.
+- Managing delivery visibility for a complex client-facing SaaS platform.
+- Keeping client, engineering, QA, and PM work aligned.
 
-### SaaS Delivery & Release Governance
+### Release Governance
 
-Status: real work experience, proof needs extraction and structuring.
+Status: real work experience.
 
-- Release readiness coordination
-- Release branch and deployment governance visibility
-- QA readiness coordination
-- Failed-review tracking
-- Blocker escalation and stakeholder updates
+- Staging gates.
+- Release readiness tracking.
+- Multi-surface rollout coordination.
+- Production deployment visibility.
+- Go/no-go communication support.
 
-### Technical Coordination & Workflow Diagnosis
+### Incident / RCA Coordination
 
-Status: real work experience plus future proof refinement.
+Status: real work experience.
 
-- Mapping messy workflows into clearer implementation steps
-- Diagnosing ownership gaps, handoff friction, review loops, and delivery blockers
-- Translating business/customer needs into implementation-ready notes and acceptance criteria
-- Separating Tarun-owned coordination from engineer-owned implementation
+- Incident intake and impact framing.
+- Hotfix coordination.
+- RCA/permanent-fix follow-through.
+- Payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issue coordination.
 
-### AI Workflow Automation
+### Stakeholder Communication
 
-Status: IN PROGRESS / TBD demos.
+Status: real work experience.
 
-- AI Support / Implementation Workflow Demo
-- Release Readiness AI Workflow Demo
-- Prompt chains, structured outputs, review gates, test cases, failure modes, and limitations
-- Must be framed as demo or learning proof unless past-work evidence exists
+- PM-mediated client communication.
+- Written summaries.
+- Approval gates.
+- Risk and blocker updates.
+- Engineering-focus protection from unstructured client pressure.
 
-### APIs / JSON / Postman / SQL basics
+### Documentation
 
-Status: proof still being built.
+Status: real work experience.
 
-- API request/response understanding
-- JSON structure and validation basics
-- Postman exploration and documentation
-- SQL basics for inspection, reporting, and workflow diagnosis
-- Must not imply backend engineering ownership
+- Workflow documentation.
+- Delivery references.
+- Review checklists.
+- Handover notes.
+- Junior PM enablement material.
 
-### ChatGPT / Codex-assisted implementation
+### Client Delivery
 
-Status: proof still being built.
+Status: real work experience.
 
-- Using ChatGPT and Codex to draft specs, workflows, test scenarios, demo logic, and documentation
-- Creating lightweight prototypes or implementation notes where appropriate
-- Reviewing AI output for accuracy, claim safety, and human approval needs
-- Must not imply production engineering ownership unless separately evidenced
+- Structured scope intake.
+- Delivery follow-up.
+- Client-facing status clarity.
+- Escalation handling.
+- Regional rollout communication.
 
-### Product Operations & Stakeholder Communication
+### Technical Coordination
 
-Status: real work experience, proof needs extraction and structuring.
+Status: real work experience.
 
-- Stakeholder-ready updates
-- Delivery visibility
-- Release/readiness reporting
-- ClickUp delivery pipelines and accountability workflows
-- Interview-defensible communication around ownership boundaries
+- Coordinating around APIs, payment gateways, POS/PMS integrations, release surfaces, monitoring signals, and re-platforming transitions.
+- Translating technical risk into PM-visible status, owner, next action, and stakeholder impact.
+- Keeping architecture and implementation ownership with engineers.
 
-## Workflow
+### Implementation Support
 
-TODO: Track learning and proof artifacts across the skill clusters above. Each item must be labeled as real work experience, current demo, or future learning target.
+Status: real work experience.
 
-## Tools Used
+- Turning messy delivery inputs into tasks, priorities, sequencing, acceptance context, and follow-up.
+- Supporting QA readiness and staging evidence.
+- Maintaining tracker hygiene and accountability.
 
-Current and planned tools:
+### AI / Automation As Secondary Process Improvement
 
-- ChatGPT
-- Codex
-- Claude Code
-- APIs
-- JSON
-- Postman
-- Google Sheets
-- SQL basics
-- Prompt chains
-- Workflow automation tools
+Status: secondary, scope VERIFY.
 
-## Tarun Owned
+- AI-assisted code review / delivery automation may be mentioned only as internal process improvement.
+- Optional AI demos are future proof only.
+- AI must not become the main portfolio identity.
 
-TODO: Define hands-on learning, workflow mapping, prompt design, API/request exploration, lightweight prototypes, test scenarios, documentation, demo walkthroughs, product operations, stakeholder communication, and release/readiness coordination.
+## Public Proof To Extract
 
-## Engineers Owned
-
-TODO: Separate any engineering-owned implementation, production code, architecture, infrastructure, test automation, or deployment work.
-
-## Outputs
-
-TODO: Add links or paths to demo READMEs, screenshots, prompt chains, sample JSON, Postman collections, SQL snippets, automation diagrams, and test cases as they become available.
-
-## Human Review Gate
-
-TODO: Define review standards for whether an artifact is accurate, role-relevant, and safe to show publicly.
-
-## Test Cases
-
-TODO: Add learning proof tests such as valid JSON output, API request/response handling, SQL query explanation, prompt-chain edge cases, human review checks, and demo walkthrough readiness.
-
-## Failure Modes
-
-TODO: Identify risks such as buzzword-heavy claims, shallow demos, broken sample data, hallucinated outputs, unreviewed AI drafts, or claims that imply software engineering ownership.
-
-## Limitations
-
-TODO: Keep boundaries clear: this roadmap proves implementation fluency and AI-native operator skill, not traditional engineering, ML research, or DevOps architecture.
-
-## Interview Walkthrough
-
-TODO: Create a concise answer for `How technical are you?` that explains practical fluency, current proof artifacts, and ownership boundaries.
+- Sanitized delivery tracker screenshot or recreated artifact.
+- Release readiness checklist.
+- Incident/RCA flow example.
+- Stakeholder update sample.
+- Handover checklist.
+- Junior PM enablement example.
+- Case-study diagrams with private details removed.
 
 ## Claim Safety Notes
 
-- Use `building fluency`, `hands-on implementation workflow`, `AI-assisted demo`, and `technical operator` language.
-- Label each proof item as real work experience, current demo, or future learning target.
-- Treat SABA as technical delivery proof, not AI implementation proof.
-- Avoid titles or wording that imply software engineering, ML engineering, DevOps, cloud architecture, or research ownership.
+- Use Technical / Delivery PM language.
+- Do not claim engineering, architecture, infrastructure, DevOps, ML, or AI ownership.
+- Keep exact metrics hedged unless evidence exists.
+- Sanitize private names, task IDs, URLs, credentials, and architecture details.
+

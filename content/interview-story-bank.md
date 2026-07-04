@@ -1,69 +1,136 @@
 # Interview Story Bank
 
-Status: needs creation
+Status: v1 prompt bank for Remote Technical / Delivery PM interviews.
 
-## Problem
+## Purpose
 
-TODO: Capture the interview problem this bank solves: explaining Tarun's AI-native implementation lane clearly without overclaiming engineering or AI/ML ownership.
+Prepare concise, interview-defensible stories for remote Technical / Delivery PM, Delivery PM, SaaS implementation PM, client delivery PM, release coordinator, and process-heavy product operations roles.
 
-## Context
+## Story Rules
 
-TODO: Add role targets, audience expectations, resume/LinkedIn alignment, and proof artifact connections.
+- Keep the main identity delivery-PM-first, not AI-first.
+- Separate Tarun-owned PM work from engineer-owned technical work.
+- Keep all metrics approximate unless verified.
+- Use public-safe names only.
+- Do not expose client names, company names, developer names, stakeholder names, task IDs, internal URLs, credentials, or sensitive architecture details.
 
-## Workflow
+## Story Prompts
 
-TODO: Define how stories will be selected, structured, reviewed for claim safety, and linked to portfolio artifacts.
+### Why remote Technical / Delivery PM?
 
-## Tools Used
+Prompt: Explain why the target lane is remote Technical / Delivery PM and how the hospitality SaaS experience proves it.
 
-TODO: List tools used to maintain this bank, such as Markdown, Codex, ChatGPT, Google Docs, resume variants, and proof artifacts.
+Answer shape:
 
-## Tarun Owned
+- I bring structure to complex SaaS delivery.
+- I work well between client stakeholders, engineers, QA, and release pressure.
+- My strongest proof is stabilization, incident follow-through, documentation, and stakeholder clarity.
 
-TODO: Document Tarun-owned actions, decisions, coordination work, stakeholder communication, workflow design, review gates, and implementation support.
+### Why not AI-first PM anymore?
 
-## Engineers Owned
+Prompt: Explain the positioning pivot away from AI-first language.
 
-TODO: Document engineering-owned work for each story where applicable.
+Answer shape:
 
-## Outputs
+- AI is useful as secondary process improvement.
+- My market-ready proof is real delivery and stabilization work.
+- I do not want the portfolio to overstate AI or distract from Technical / Delivery PM fit.
 
-TODO: Add answer drafts for role-fit, technical fluency, SABA, AI support demo, release readiness, ownership boundaries, and compensation conversations.
+### Hospitality SaaS stabilization story
 
-## Human Review Gate
+Prompt: Tell the flagship hospitality SaaS stabilization story using public-safe language.
 
-TODO: Define review steps for accuracy, interview defensibility, and alignment with resume/LinkedIn.
+Answer shape:
 
-## Test Cases
+- Complex multi-tenant hospitality SaaS platform.
+- ~25 months primary accountable PM.
+- Coordinated delivery across multiple surfaces and integrations.
+- Owned PM operating rhythm, release governance, incident/RCA follow-through, documentation, and stakeholder clarity.
+- Engineers owned code, architecture, infrastructure, deployments, and technical fixes.
 
-TODO: Add mock interview prompts and acceptance criteria for concise, credible answers.
+### Payment reliability coordination
 
-## Failure Modes
+Prompt: Describe the payment reliability issue without overclaiming metrics.
 
-TODO: Identify risks such as sounding like a generic PM, overstating engineering ownership, using buzzwords, or failing to explain technical fluency.
+Answer shape:
 
-## Limitations
+- Payment confirmation/reconciliation failure mode.
+- Coordinated owner clarity, staging, production follow-up, and stakeholder communication.
+- Engineers implemented technical fixes.
+- Outcome: closed the failure mode; no recovery numbers unless proven.
 
-TODO: Note missing proof, unverified metrics, and answers that require future artifacts.
+### Re-platforming delivery coordination
 
-## Interview Walkthrough
+Prompt: Explain coordination around platform transition work without sounding like the architect.
 
-TODO: Create reusable STAR-style and proof-first walkthroughs for:
+Answer shape:
 
-- Why AI-native Technical Implementation / Solutions Operator
-- Why not pure PM
-- Why not software engineering
-- How technical are you
-- SABA release governance
-- QA readiness and test coordination
-- Failed-review trackers
-- AI-assisted PR review workflow
-- AI Support / Implementation Workflow Demo
-- Release Readiness AI Workflow Demo
-- What Tarun owned vs what engineers owned
+- Major platform transition work happened during the engagement.
+- My role was sequencing, risk visibility, testing readiness, fallback awareness, and rollout communication.
+- Engineers owned architecture and implementation.
+- Keep sensitive architecture details sanitized.
 
-## Claim Safety Notes
+### Junior PM enablement
 
-- Keep answers grounded in delivery, workflow translation, implementation readiness, and stakeholder-ready execution.
-- Avoid unsupported claims about production code, architecture, ML, DevOps, or infrastructure ownership.
+Prompt: Explain how you scaled delivery support.
 
+Answer shape:
+
+- 2 junior PMs supported day-to-day delivery during specific periods.
+- I onboarded/directed them while accountability remained with me.
+- Documentation, tracker hygiene, checklists, and escalation rules helped maintain delivery consistency.
+
+### Incident/RCA follow-through
+
+Prompt: Explain how you handle production incidents as a PM.
+
+Answer shape:
+
+- Capture issue, impact, owner, priority, affected surface, mitigation, and next action.
+- Coordinate hotfix through staging/production.
+- Track RCA/permanent-fix follow-up.
+- Communicate stakeholder status clearly.
+
+### What I owned vs engineers owned
+
+Prompt: Draw the ownership boundary clearly.
+
+Answer shape:
+
+- I owned delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, and PM rhythm.
+- Engineers owned production code, debugging, architecture, infrastructure implementation, deployment mechanics, root-cause technical fixes, and test automation implementation.
+
+### Remote stakeholder communication
+
+Prompt: Explain how you manage remote/distributed delivery communication.
+
+Answer shape:
+
+- Single source of truth in tracker.
+- Written summaries.
+- PM-mediated client communication.
+- Approval gates.
+- Clear owner/status/next-action format.
+- Engineers shielded from unstructured client pressure.
+
+### Why I fit SaaS implementation / client delivery roles
+
+Prompt: Connect the work to target roles.
+
+Answer shape:
+
+- Integration-heavy SaaS delivery.
+- Client-facing stakeholder clarity.
+- Release and rollout coordination.
+- Incident/RCA follow-through.
+- Documentation and handover.
+- Practical technical coordination without claiming engineering ownership.
+
+## VERIFY Before Strong Claims
+
+- Property count: ~179 vs 240+.
+- Exact incident reduction.
+- Exact payment recovery volume.
+- Exact SLA performance.
+- Exact business impact.
+- AI-assisted delivery automation scope.

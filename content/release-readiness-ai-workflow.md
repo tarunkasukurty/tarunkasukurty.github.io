@@ -1,57 +1,65 @@
-# Release Readiness AI Workflow Demo
+# Optional Release Readiness AI Workflow Demo
 
-Status: IN PROGRESS / TBD / to build during 60-day sprint
+Status: secondary / optional / future proof demo. TBD.
+
+This file must not dominate the portfolio and must not be described as real production work from the hospitality SaaS engagement.
+
+## Purpose
+
+Optional future demo showing how AI could support release-readiness summarization, risk categorization, missing-evidence checks, and stakeholder-ready update drafting.
+
+## Positioning Rule
+
+AI/automation is secondary process improvement only. The main portfolio identity is Remote Technical / Delivery Project Manager.
 
 ## Problem
 
-TODO: Define the release readiness problem this AI-assisted workflow addresses.
+TBD: Define a release-readiness workflow problem using fictional or sanitized sample data.
 
 ## Context
 
-TODO: Connect the demo to SaaS delivery, release governance, QA readiness, blocker escalation, and stakeholder communication.
+TBD: Connect to general SaaS delivery, release governance, QA readiness, blocker escalation, and stakeholder communication without using confidential source data.
 
 ## Workflow
 
-TODO: Map inputs, AI-assisted processing, human review, and final stakeholder-ready outputs.
+TBD: Inputs, AI-assisted summary, human review, corrected readiness output, and stakeholder-ready update.
 
 ## Tools Used
 
-TODO: List actual tools used when built, such as ChatGPT, Codex, APIs, JSON, Postman, Google Sheets, prompt chains, and workflow automation tools.
+TBD. List tools only after they are actually used.
 
 ## Tarun Owned
 
-TODO: Define Tarun-owned work such as release readiness criteria, workflow mapping, prompt chain design, report structure, risk categories, and review gates.
+TBD: Release-readiness criteria, workflow mapping, prompt-chain design, risk categories, human-review gates, documentation, and test scenarios.
 
 ## Engineers Owned
 
-TODO: Define engineering-owned work such as code changes, PR implementation, deployment mechanics, test automation implementation, and infrastructure where applicable.
+TBD if applicable. Do not imply ownership of release code, test automation, deployment infrastructure, or architecture.
 
 ## Outputs
 
-TODO: Add readiness report, stakeholder update, rollback checklist, test gaps, go/no-go risks, screenshots, and sample outputs when available.
+TBD: Readiness report, stakeholder update, rollback checklist, test gaps, go/no-go risks, screenshots, sample outputs, and limitations.
 
 ## Human Review Gate
 
-TODO: Define who reviews AI-generated readiness outputs and what must be checked before release communication.
+AI can draft a readiness summary, but a human must verify QA evidence, blocker status, owner clarity, rollback path, and stakeholder wording before use.
 
 ## Test Cases
 
-TODO: Include scenarios for clean release, missing QA evidence, blocked release, failed review cycle, rollback risk, dependency issue, and incomplete release notes.
+TBD: Clean release, missing QA evidence, blocked release, failed review cycle, rollback risk, dependency issue, incomplete release notes, and sensitive-data leakage.
 
 ## Failure Modes
 
-TODO: Identify failures such as missing PR context, incorrect risk level, stale QA status, unverified rollback path, hallucinated blockers, or unclear ownership.
+- Missing or stale QA evidence.
+- Incorrect risk level.
+- Hallucinated blocker.
+- Unclear owner.
+- Unverified rollback path.
+- Making optional AI demos look like the portfolio's main identity.
 
 ## Limitations
 
-TODO: State demo limits, missing integrations, assumptions, and what remains manual.
-
-## Interview Walkthrough
-
-TODO: Explain how the workflow turns messy release inputs into implementation-ready and stakeholder-ready outputs with human review.
-
-## Claim Safety Notes
-
-- Position this as AI-assisted release readiness, not full release automation unless proven.
-- Do not claim engineering ownership of release code, test automation, deployment infrastructure, or architecture.
-- Keep SABA metrics approximate unless verified.
+- Not production work.
+- Not a client-delivered system.
+- Not evidence of software engineering, DevOps, or architecture ownership.
+- Optional future proof only.
