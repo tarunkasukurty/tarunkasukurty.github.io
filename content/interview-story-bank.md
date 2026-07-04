@@ -128,7 +128,7 @@ Answer shape:
 
 ## VERIFY Before Strong Claims
 
-- Property count: ~179 vs 240+.
+- Property count correction: use `240+ hotel properties` in public wording.
 - Exact incident reduction.
 - Exact payment recovery volume.
 - Exact SLA performance.

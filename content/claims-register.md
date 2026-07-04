@@ -42,7 +42,7 @@ Claims that can be used with approximate or careful wording:
 
 Claims or details that need evidence or reconciliation before strong public use:
 
-- Property count correction: previous conflicting value was ~179; correct value confirmed by user/resume wording is 240+; public wording is `240+ hotel properties`; confidence is DEFENSIBLE WITH USER CONFIRMATION because `private/resume.md` is not present in this repo snapshot.
+- Property count correction: previous conflicting value was ~179 in the private evidence document; correct value confirmed by user and supported by `private/resume.md` is 240+; public wording is `240+ hotel properties`; confidence is SAFE for public portfolio wording.
 - Exact project dates and whether `Jul 2026` should be shown as end date, current role, or present depending on resume strategy.
 - Exact release/deployment totals beyond `300+ tracked deployment items`.
 - Exact incident reduction.
