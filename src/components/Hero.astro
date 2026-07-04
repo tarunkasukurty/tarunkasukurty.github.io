@@ -1,0 +1,57 @@
+---
+import { homepage, roleFit } from "@data/site";
+import { withBase } from "@lib/paths";
+---
+
+<section class="hero section">
+  <div class="container hero-grid">
+    <div class="stack">
+      <p class="eyebrow">Remote Technical / Delivery Project Manager</p>
+      <h1>{homepage.heroHeadline}</h1>
+      <p class="lead">{homepage.subheadline}</p>
+      <div class="button-row">
+        <a class="button primary" href={withBase("/case-studies/")}>View case studies</a>
+        <a class="button" href={withBase("/resume/")}>Resume status</a>
+      </div>
+      <div class="meta-row">
+        {roleFit.map((role) => <span class="pill">{role}</span>)}
+      </div>
+    </div>
+    <aside class="panel visual-card" aria-label="Delivery operating system overview">
+      <img src={withBase("/assets/delivery-system-map.svg")} alt="Delivery operating system map from intake to RCA follow-through" />
+    </aside>
+  </div>
+</section>
+
+<style>
+  .hero {
+    padding-top: 88px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+    gap: 30px;
+    align-items: center;
+  }
+
+  .visual-card {
+    overflow: hidden;
+    background: linear-gradient(145deg, rgba(102, 208, 164, 0.1), rgba(126, 182, 255, 0.08));
+  }
+
+  .visual-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 920px) {
+    .hero {
+      padding-top: 52px;
+    }
+
+    .hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

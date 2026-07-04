@@ -4,3 +4,7 @@ scripts/
 Tarun_PM_Resume_ATS.pdf
 Tarun_PM_Resume_Final.md
 .DS_Store
+node_modules/
+dist/
+.astro/
+.pnpm-store/

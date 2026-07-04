@@ -1,0 +1,92 @@
+---
+interface Props {
+  study: {
+    data: {
+      title: string;
+      eyebrow: string;
+      summary: string;
+      proofPoints: string[];
+      context: string[];
+      problem: string[];
+      myRole: string[];
+      engineersOwned: string[];
+      constraints: string[];
+      actions: string[];
+      process: string[];
+      outcomes: string[];
+      shows: string[];
+      safetyNote: string;
+    };
+  };
+}
+
+const { study } = Astro.props;
+const sections = [
+  ["Context", study.data.context],
+  ["Problem", study.data.problem],
+  ["My role", study.data.myRole],
+  ["What engineers owned", study.data.engineersOwned],
+  ["Constraints", study.data.constraints],
+  ["Actions taken", study.data.actions],
+  ["Delivery system / process", study.data.process],
+  ["Outcome", study.data.outcomes],
+  ["What this shows", study.data.shows]
+];
+---
+
+<article class="case-study">
+  <section class="section compact">
+    <div class="container stack">
+      <p class="eyebrow">{study.data.eyebrow}</p>
+      <h1>{study.data.title}</h1>
+      <p class="lead">{study.data.summary}</p>
+      <div class="meta-row">
+        {study.data.proofPoints.map((point) => <span class="pill">{point}</span>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container split">
+      <div class="stack">
+        {
+          sections.map(([title, items]) => (
+            <section class="panel pad detail-section">
+              <h2>{title}</h2>
+              <ul class="list">
+                {(items as string[]).map((item) => <li>{item}</li>)}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+      <aside class="panel pad sticky-note">
+        <p class="eyebrow">Claim safety</p>
+        <h3>Public-safe boundary</h3>
+        <p>{study.data.safetyNote}</p>
+      </aside>
+    </div>
+  </section>
+</article>
+
+<style>
+  .detail-section {
+    box-shadow: none;
+  }
+
+  .detail-section h2 {
+    margin-bottom: 14px;
+    font-size: clamp(1.55rem, 3vw, 2.1rem);
+  }
+
+  .sticky-note {
+    position: sticky;
+    top: 96px;
+  }
+
+  @media (max-width: 860px) {
+    .sticky-note {
+      position: static;
+    }
+  }
+</style>

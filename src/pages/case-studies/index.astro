@@ -1,0 +1,37 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@layouts/Layout.astro";
+import CaseStudyCard from "@components/CaseStudyCard.astro";
+import { caseStudyHref } from "@lib/paths";
+
+const studies = (await getCollection("case-studies")).sort((a, b) => a.data.order - b.data.order);
+---
+
+<Layout title="Case Studies">
+  <section class="section">
+    <div class="container stack">
+      <div class="section-heading">
+        <p class="eyebrow">Case studies</p>
+        <h1>Recruiter-readable proof of delivery maturity</h1>
+        <p class="lead">
+          These case studies show stabilization, incident/RCA follow-through, delivery process,
+          handover, and stakeholder clarity. They avoid private names and unsupported engineering
+          ownership claims.
+        </p>
+      </div>
+      <div class="grid three">
+        {
+          studies.map((study) => (
+            <CaseStudyCard
+              title={study.data.title}
+              eyebrow={study.data.eyebrow}
+              summary={study.data.summary}
+              proofPoints={study.data.proofPoints}
+              href={caseStudyHref(study.id)}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</Layout>

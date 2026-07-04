@@ -1,0 +1,40 @@
+---
+import { ownership } from "@data/site";
+---
+
+<section class="ownership panel pad" aria-labelledby="ownership-title">
+  <div class="section-heading">
+    <p class="eyebrow">Ownership boundary</p>
+    <h2 id="ownership-title">Clear PM ownership, clear engineering ownership</h2>
+    <p>This boundary is intentionally explicit so the portfolio stays interview-defensible.</p>
+  </div>
+  <div class="grid two">
+    <article>
+      <h3>Tarun owned</h3>
+      <p>{ownership.tarun}</p>
+    </article>
+    <article>
+      <h3>Engineers owned</h3>
+      <p>{ownership.engineers}</p>
+    </article>
+  </div>
+</section>
+
+<style>
+  .ownership {
+    background:
+      linear-gradient(135deg, rgba(102, 208, 164, 0.08), rgba(126, 182, 255, 0.06)),
+      var(--panel);
+  }
+
+  article {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.16);
+  }
+
+  h3 {
+    margin-bottom: 10px;
+  }
+</style>

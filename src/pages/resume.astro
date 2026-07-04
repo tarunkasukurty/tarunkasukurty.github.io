@@ -1,0 +1,34 @@
+---
+import Layout from "@layouts/Layout.astro";
+import ResumeCTA from "@components/ResumeCTA.astro";
+import { launchTodos, operatingProof } from "@data/site";
+---
+
+<Layout title="Resume">
+  <section class="section">
+    <div class="container split">
+      <div class="stack">
+        <p class="eyebrow">Resume</p>
+        <h1>Resume available on request</h1>
+        <p class="lead">
+          A public resume PDF has not been approved for this static site yet, so this page avoids
+          copying private resume content into the public build.
+        </p>
+        <div class="meta-row">
+          {operatingProof.map((item) => <span class="pill">{item}</span>)}
+        </div>
+      </div>
+      <ResumeCTA />
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container panel pad stack">
+      <p class="eyebrow">Before launch</p>
+      <h2>Resume and contact TODOs</h2>
+      <ul class="list">
+        {launchTodos.map((todo) => <li>{todo}</li>)}
+      </ul>
+    </div>
+  </section>
+</Layout>

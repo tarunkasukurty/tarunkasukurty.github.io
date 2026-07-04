@@ -1,0 +1,21 @@
+---
+import { siteMeta } from "@data/site";
+import { withBase } from "@lib/paths";
+---
+
+<section class="panel pad contact-cta">
+  <div class="split">
+    <div class="stack">
+      <p class="eyebrow">Contact</p>
+      <h2>Open to remote Technical / Delivery PM roles</h2>
+      <p>
+        Best-fit conversations: remote delivery PM, technical PM, SaaS implementation,
+        client delivery, release coordination, and process-heavy product operations.
+      </p>
+    </div>
+    <div class="stack">
+      <p>{siteMeta.emailStatus}. Add an approved email or LinkedIn link before launch.</p>
+      <a class="button primary" href={withBase("/contact/")}>Contact details</a>
+    </div>
+  </div>
+</section>

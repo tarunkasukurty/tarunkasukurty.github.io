@@ -1,0 +1,58 @@
+---
+import Layout from "@layouts/Layout.astro";
+import OwnershipBoundaryBlock from "@components/OwnershipBoundaryBlock.astro";
+import { homepage, roleFit } from "@data/site";
+---
+
+<Layout title="About">
+  <section class="section">
+    <div class="container split">
+      <div class="stack">
+        <p class="eyebrow">About</p>
+        <h1>Calm delivery structure for complex SaaS work</h1>
+        <p class="lead">{homepage.subheadline}</p>
+        <div class="meta-row">
+          {roleFit.map((role) => <span class="pill">{role}</span>)}
+        </div>
+      </div>
+      <aside class="panel pad stack">
+        <p class="eyebrow">Operating style</p>
+        <h2>Remote-ready PM rhythm</h2>
+        <ul class="list">
+          <li>Single source of truth in tracker-style delivery systems.</li>
+          <li>Written stakeholder summaries and approval gates.</li>
+          <li>Release readiness, incident/RCA, and permanent-fix follow-through.</li>
+          <li>Documentation and handover patterns that reduce repeated context.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container">
+      <OwnershipBoundaryBlock />
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container grid two">
+      <article class="panel pad stack">
+        <p class="eyebrow">What this portfolio is</p>
+        <h2>Technical / Delivery PM proof</h2>
+        <p>
+          The site is built around delivery maturity, stakeholder clarity, release discipline,
+          incident/RCA follow-through, documentation, and implementation support.
+        </p>
+      </article>
+      <article class="panel pad stack">
+        <p class="eyebrow">What this portfolio is not</p>
+        <h2>No inflated role positioning</h2>
+        <p>
+          AI/automation stays secondary. The site keeps role boundaries explicit and avoids
+          implying ownership of engineering implementation, infrastructure, architecture, or
+          executive product strategy.
+        </p>
+      </article>
+    </div>
+  </section>
+</Layout>

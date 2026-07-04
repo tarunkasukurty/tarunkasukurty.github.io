@@ -1,0 +1,37 @@
+---
+import Layout from "@layouts/Layout.astro";
+import ContactCTA from "@components/ContactCTA.astro";
+import { roleFit } from "@data/site";
+---
+
+<Layout title="Contact">
+  <section class="section">
+    <div class="container split">
+      <div class="stack">
+        <p class="eyebrow">Contact</p>
+        <h1>Open to remote Technical / Delivery PM conversations</h1>
+        <p class="lead">
+          Best-fit roles involve client-facing SaaS delivery, technical coordination, release
+          discipline, incident/RCA follow-through, documentation, and stakeholder clarity.
+        </p>
+        <div class="meta-row">
+          {roleFit.map((role) => <span class="pill">{role}</span>)}
+        </div>
+      </div>
+      <aside class="panel pad stack">
+        <p class="eyebrow">Public contact status</p>
+        <h2>Contact details pending approval</h2>
+        <p>
+          Add an approved email and LinkedIn URL before launch. This placeholder prevents private
+          resume details from being copied into the public site without approval.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container">
+      <ContactCTA />
+    </div>
+  </section>
+</Layout>

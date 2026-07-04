@@ -1,0 +1,20 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@layouts/Layout.astro";
+import CaseStudyTemplate from "@components/CaseStudyTemplate.astro";
+import { caseStudySlug } from "@lib/paths";
+
+export async function getStaticPaths() {
+  const studies = await getCollection("case-studies");
+  return studies.map((study) => ({
+    params: { slug: caseStudySlug(study.id) },
+    props: { study }
+  }));
+}
+
+const { study } = Astro.props;
+---
+
+<Layout title={study.data.title} description={study.data.summary}>
+  <CaseStudyTemplate study={study} />
+</Layout>

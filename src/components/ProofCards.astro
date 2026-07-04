@@ -1,0 +1,30 @@
+---
+import { proofCards } from "@data/site";
+---
+
+<div class="grid three">
+  {
+    proofCards.map((card) => (
+      <article class="proof-card panel pad">
+        <p class="value">{card.value}</p>
+        <h3>{card.label}</h3>
+        <p>{card.detail}</p>
+      </article>
+    ))
+  }
+</div>
+
+<style>
+  .proof-card {
+    display: grid;
+    gap: 10px;
+    min-height: 190px;
+  }
+
+  .value {
+    color: var(--accent);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    line-height: 1;
+  }
+</style>

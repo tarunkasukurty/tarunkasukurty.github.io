@@ -1,0 +1,87 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@layouts/Layout.astro";
+import Hero from "@components/Hero.astro";
+import ProofCards from "@components/ProofCards.astro";
+import CaseStudyCard from "@components/CaseStudyCard.astro";
+import OwnershipBoundaryBlock from "@components/OwnershipBoundaryBlock.astro";
+import ResumeCTA from "@components/ResumeCTA.astro";
+import ContactCTA from "@components/ContactCTA.astro";
+import { homepage, operatingProof } from "@data/site";
+import { caseStudyHref } from "@lib/paths";
+
+const studies = (await getCollection("case-studies"))
+  .sort((a, b) => a.data.order - b.data.order)
+  .filter((study) => study.data.featured);
+---
+
+<Layout title="Remote Technical / Delivery Project Manager">
+  <Hero />
+
+  <section class="section compact">
+    <div class="container stack">
+      <div class="section-heading">
+        <p class="eyebrow">Proof snapshot</p>
+        <h2>Delivery scale without inflated claims</h2>
+        <p>
+          The site uses only public-safe, recruiter-readable proof points and keeps unsupported
+          reduction, business-impact, SLA, and engineering ownership claims out of public copy.
+        </p>
+      </div>
+      <ProofCards />
+      <div class="meta-row">
+        {operatingProof.map((item) => <span class="pill">{item}</span>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Selected case studies</p>
+        <h2>Three ways to inspect the delivery work</h2>
+        <p>
+          Each case study separates PM coordination from engineer-owned implementation and uses
+          public-safe labels only.
+        </p>
+      </div>
+      <div class="grid three">
+        {
+          studies.map((study) => (
+            <CaseStudyCard
+              title={study.data.title}
+              eyebrow={study.data.eyebrow}
+              summary={study.data.summary}
+              proofPoints={study.data.proofPoints}
+              href={caseStudyHref(study.id)}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container">
+      <OwnershipBoundaryBlock />
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container split">
+      <div class="panel pad stack">
+        <p class="eyebrow">Short about</p>
+        <h2>Delivery PM first, automation second</h2>
+        <p>{homepage.shortAbout}</p>
+        <p>{homepage.aiNote}</p>
+      </div>
+      <ResumeCTA />
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container">
+      <ContactCTA />
+    </div>
+  </section>
+</Layout>
