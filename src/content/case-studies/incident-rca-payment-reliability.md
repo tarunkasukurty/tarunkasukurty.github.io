@@ -37,7 +37,7 @@ process:
   - "Coordinate engineering/QA follow-up through staging and production."
   - "Track RCA or permanent-fix work when the issue was recurring or high risk."
 outcomes:
-  - "Closed a payment reconciliation failure mode."
+  - "Coordinated follow-through on a payment reconciliation failure mode."
   - "Improved incident follow-through."
   - "Improved stakeholder clarity around status and next action."
 shows:

@@ -1,7 +1,7 @@
 ---
 import Layout from "@layouts/Layout.astro";
 import ResumeCTA from "@components/ResumeCTA.astro";
-import { launchTodos, operatingProof } from "@data/site";
+import { operatingProof } from "@data/site";
 ---
 
 <Layout title="Resume">
@@ -11,24 +11,15 @@ import { launchTodos, operatingProof } from "@data/site";
         <p class="eyebrow">Resume</p>
         <h1>Resume available on request</h1>
         <p class="lead">
-          A public resume PDF has not been approved for this static site yet, so this page avoids
-          copying private resume content into the public build.
+          I share the current resume directly for relevant remote Technical / Delivery PM
+          opportunities. This public site keeps resume files out of the static build until a
+          public copy is intentionally published.
         </p>
         <div class="meta-row">
           {operatingProof.map((item) => <span class="pill">{item}</span>)}
         </div>
       </div>
       <ResumeCTA />
-    </div>
-  </section>
-
-  <section class="section compact">
-    <div class="container panel pad stack">
-      <p class="eyebrow">Before launch</p>
-      <h2>Resume and contact TODOs</h2>
-      <ul class="list">
-        {launchTodos.map((todo) => <li>{todo}</li>)}
-      </ul>
     </div>
   </section>
 </Layout>

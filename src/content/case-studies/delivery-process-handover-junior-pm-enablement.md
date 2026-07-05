@@ -16,7 +16,7 @@ problem:
   - "Junior PM support needed enough structure to be useful without blurring accountability."
 myRole:
   - "Owned PM operating rhythm, documentation, tracker hygiene, handover patterns, junior PM enablement, and stakeholder communication standards."
-  - "Onboarded and directed junior PMs while accountability remained with me."
+  - "Onboarded and supported junior PMs while accountability remained with me."
 engineersOwned:
   - "Production code"
   - "Technical implementation"

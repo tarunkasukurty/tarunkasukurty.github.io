@@ -66,10 +66,3 @@ export const roleFit = [
   "Client Delivery PM",
   "Release / Delivery Coordinator"
 ];
-
-export const launchTodos = [
-  "Add an approved public resume PDF to public/resume/ when ready.",
-  "Set SITE_URL and BASE_PATH for the final GitHub Pages repository or custom domain.",
-  "Add a public contact email or LinkedIn link only after approval.",
-  "Add sanitized proof screenshots or recreated artifacts when available."
-];

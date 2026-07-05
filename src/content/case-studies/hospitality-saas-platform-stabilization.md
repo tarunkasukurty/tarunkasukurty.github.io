@@ -50,11 +50,11 @@ outcomes:
   - "Improved stakeholder clarity."
   - "Improved delivery visibility."
   - "Improved handover and junior PM enablement."
-  - "Reduced repeat incidents through RCA follow-up, stated qualitatively only."
+  - "Helped reduce repeat incident patterns through RCA follow-up, stated qualitatively only."
 shows:
   - "Can bring order to complex SaaS delivery."
   - "Can coordinate client-facing technical work without claiming engineering ownership."
   - "Can manage release and incident pressure calmly."
   - "Can build documentation and operating rhythm for distributed delivery."
-safetyNote: "Public-safe draft. No real client names, company identifiers, private operational references, or confidential implementation details are used."
+safetyNote: "Public-safe summary. No real client names, company identifiers, private operational references, or confidential implementation details are used."
 ---
