@@ -40,8 +40,8 @@ Project Manager / Product Owner at a delivery agency. Public copy must sanitize 
 - AWS Architect
 - ML Engineer
 - AI Engineer
-- AI-first PM
-- Prompt Engineer
+- AI-primary PM
+- Prompt-focused role
 - Product Strategist
 - Founder-style operator
 - Generic Product Manager without delivery/process fit
@@ -54,7 +54,7 @@ Recruiters and hiring managers screening for remote Technical PM, Delivery PM, S
 
 Build a clean, calm, recruiter-friendly portfolio for remote Technical / Delivery PM job applications. The portfolio should prove delivery maturity, project stabilization, stakeholder clarity, incident follow-through, documentation, release discipline, and process ownership.
 
-This is not a flashy product portfolio. This is not an AI-first portfolio. This is not a founder/product-strategy website.
+This is not a flashy product portfolio. This is not an AI-primary portfolio. This is not a founder/product-strategy website.
 
 ## Public-Safe Naming
 
@@ -73,10 +73,10 @@ Do not use:
 
 - Real client name
 - Real delivery company name
-- Developer names
-- Stakeholder names
-- Task IDs
-- Internal URLs
+- Individual engineer identifiers
+- Individual stakeholder identifiers
+- Internal work-item identifiers
+- Internal links
 - Credentials
 - Confidential architecture diagrams or sensitive architecture details
 
@@ -124,9 +124,9 @@ The portfolio must clearly separate real work experience from optional AI/proces
 ## Must Avoid Saying
 
 - AI-Native Technical Implementation / Solutions Operator
-- AI-first PM
-- AI-first Project Manager
-- Prompt Engineer
+- AI-primary PM
+- AI-primary Project Manager
+- Prompt-focused role
 - AI Engineer
 - ML Engineer
 - Software Engineer
@@ -143,12 +143,12 @@ The portfolio must clearly separate real work experience from optional AI/proces
 
 ## Claims Requiring Caution
 
-- Property count correction: previous conflicting value was ~179; correct public wording is `240+ hotel properties`.
+- Property count correction: previous evidence had a conflicting lower value; correct public wording is `240+ hotel properties`.
 - 300+ tracked deployment items is a defensible floor, not an exact release count.
 - 7 payment gateways and 6-8 POS/PMS integrations are allowed when framed as delivery coordination.
 - Re-platforming transitions may be mentioned only as delivery coordination; do not expose sensitive architecture details.
 - AI-assisted code review / delivery automation must stay secondary and VERIFY until scope and artifacts are reviewed.
-- Do not use 95% SLA, 250+ recovered orders/month, 85% reduction, 40% incident reduction, revenue, ARR, or exact business-impact claims without proof.
+- Do not use unsupported SLA, recovery-volume, incident-reduction, financial-impact, or exact business-impact claims without proof.
 
 ## Final Site Map
 
@@ -195,7 +195,7 @@ Specific, grounded, interview-defensible, recruiter-readable, and public-safe. A
 - Property count reflected as `240+ hotel properties`.
 - Resume variant selected for public use.
 - Case-study artifacts or sanitized recreations identified.
-- Private names, task IDs, URLs, and architecture details removed from public copy.
+- Private names, internal identifiers, links, and architecture details removed from public copy.
 - AI/automation downgraded to secondary process-improvement.
 - Claims register reviewed.
 - Site map and homepage content summary approved.

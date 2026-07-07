@@ -9,6 +9,7 @@ const caseStudies = defineCollection({
     title: z.string(),
     eyebrow: z.string(),
     summary: z.string(),
+    intro: z.string(),
     order: z.number(),
     featured: z.boolean().default(false),
     proofPoints: stringList,
@@ -21,6 +22,15 @@ const caseStudies = defineCollection({
     process: stringList,
     outcomes: stringList,
     shows: stringList,
+    artifacts: z
+      .array(
+        z.object({
+          label: z.string(),
+          href: z.string(),
+          description: z.string()
+        })
+      )
+      .default([]),
     safetyNote: z.string()
   })
 });

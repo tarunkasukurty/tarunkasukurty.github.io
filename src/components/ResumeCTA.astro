@@ -6,14 +6,14 @@ import { withBase } from "@lib/paths";
 <section class="panel pad resume-cta">
   <div class="stack">
     <p class="eyebrow">Resume</p>
-    <h2>Resume available on request</h2>
+    <h2>Resume ready to download</h2>
     <p>
-      I can share the current resume directly for relevant remote Technical / Delivery PM
-      opportunities. The public site does not publish a resume file by default.
+      Download the current resume for a concise view of delivery PM experience, SaaS coordination,
+      release governance, incident follow-through, and stakeholder communication.
     </p>
     <div class="button-row">
-      <a class="button primary" href={withBase("/resume/")}>View resume page</a>
-      <span class="pill">{siteMeta.resumeStatus}</span>
+      <a class="button primary" href={withBase(siteMeta.resumeHref)}>Download resume</a>
+      <a class="button" href={withBase("/resume/")}>View resume page</a>
     </div>
   </div>
 </section>

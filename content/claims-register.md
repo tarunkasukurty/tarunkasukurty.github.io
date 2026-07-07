@@ -29,10 +29,10 @@ Claims that can be used with approximate or careful wording:
 - Coordinated delivery across web, mobile, dashboard, integrations, and regional rollout surfaces.
 - Coordinated delivery around major re-platforming transitions, stated as delivery coordination only and with sensitive technical details sanitized.
 - Ran incident/hotfix/RCA coordination for payment, POS sync, duplicate order, PWA caching/white-screen, security, and regional rollout issues.
-- Closed a payment reconciliation failure mode.
-- Reduced repeat incidents through RCA follow-up, stated qualitatively only.
+- Coordinated follow-through on a payment reconciliation failure mode.
+- Created clearer visibility and follow-through around recurring incident patterns, stated qualitatively only.
 - Improved release discipline.
-- Standardized retry, staging, and escalation flows.
+- Standardized staging, escalation, and review visibility patterns.
 - Improved delivery visibility.
 - Improved stakeholder clarity.
 - Improved handover and junior PM enablement.
@@ -42,32 +42,32 @@ Claims that can be used with approximate or careful wording:
 
 Claims or details that need evidence or reconciliation before strong public use:
 
-- Property count correction: previous conflicting value was ~179 in the private evidence document; correct value confirmed by user and supported by `private/resume.md` is 240+; public wording is `240+ hotel properties`; confidence is SAFE for public portfolio wording.
-- Exact project dates and whether `Jul 2026` should be shown as end date, current role, or present depending on resume strategy.
+- Property count correction: previous evidence had a conflicting lower value; correct value confirmed by user and supported by the private resume source is 240+; public wording is `240+ hotel properties`; confidence is SAFE for public portfolio wording.
+- Exact project dates should match the approved resume strategy before future resume variants change.
 - Exact release/deployment totals beyond `300+ tracked deployment items`.
 - Exact incident reduction.
 - Exact recovery volume from payment reconciliation.
 - Exact SLA performance.
 - Exact defect escape rate, sprint velocity, or incident trend metrics.
-- Exact business impact, revenue, ARR, or cost savings.
+- Exact business impact, financial impact, or cost savings.
 - AI-assisted code review / delivery automation ownership, scope, and artifacts.
 - Product-side AI feature coordination scope.
 - Re-platforming details that may reveal sensitive architecture.
-- Public resume path.
+- Public resume path: `public/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf` is allowed only as a sanitized public resume, not a raw private resume export.
 - LinkedIn URL confirmation before site use.
 - GitHub URL, if used.
 - Portfolio URL.
 - Deployment target.
-- Sanitized screenshots or recreated proof artifacts.
+- Additional sanitized screenshots or recreated proof artifacts beyond the current public recreated examples.
 
 ## REMOVE / DO NOT USE
 
 Claims or details to remove unless future evidence explicitly supports safe public use:
 
 - AI-Native Technical Implementation / Solutions Operator.
-- AI-first PM.
-- AI-first Project Manager.
-- Prompt Engineer.
+- AI-primary PM.
+- AI-primary Project Manager.
+- Prompt-focused role.
 - Product Strategist.
 - Founder-style portfolio positioning.
 - AI Engineer.
@@ -85,18 +85,15 @@ Claims or details to remove unless future evidence explicitly supports safe publ
 - Owned technical root-cause fixes.
 - Built production automation unless evidence proves that scope.
 - Led engineering architecture.
-- 95% SLA.
-- 250+ recovered orders/month.
-- 85% reduction.
-- 40% incident reduction.
+- Unsupported SLA, recovery-volume, incident-reduction, or exact impact metrics.
 - Any exact incident reduction claim without evidence.
-- Revenue, ARR, or business-impact numbers without evidence.
+- Financial-impact or business-impact numbers without evidence.
 - Real client name.
 - Real delivery company name.
-- Developer names.
-- Stakeholder names.
-- Task IDs.
-- Internal URLs.
+- Individual engineer identifiers.
+- Individual stakeholder identifiers.
+- Internal work-item identifiers.
+- Internal links.
 - Credentials.
 - Raw confidential data.
 - Confidential architecture diagrams or sensitive architecture details.

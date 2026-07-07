@@ -4,7 +4,7 @@
 
 Follow `portfolio_context.md`, the content files in `content/`, and user-provided evidence/resume files.
 
-Use repository files, evidence artifacts, resume/LinkedIn material, and user-provided screenshots as evidence. Keep unknowns as `TBD`. Do not invent URLs, artifact readiness, screenshots, resume paths, GitHub links, metrics, client names, task IDs, ownership claims, or architecture details.
+Use repository files, evidence artifacts, resume/LinkedIn material, and user-provided screenshots as evidence. Keep unknowns as `TBD`. Do not invent web links, artifact readiness, screenshots, resume paths, GitHub links, metrics, client names, internal work-item identifiers, ownership claims, or architecture details.
 
 ## Primary Positioning
 
@@ -18,9 +18,9 @@ The portfolio must position Tarun Trilochan Kasukurty as a:
 
 - The hospitality SaaS stabilization case is the flagship real-work proof asset.
 - AI is secondary process improvement only; it must not become the main identity.
-- Public copy must sanitize private names, real client/company names, developer names, stakeholder names, task IDs, internal URLs, credentials, and sensitive architecture details.
+- Public copy must sanitize private names, real client/company names, individual engineer/stakeholder identifiers, internal work-item identifiers, internal links, credentials, and sensitive architecture details.
 - Do not expose raw confidential evidence.
-- Do not frame Tarun as an AI-first PM, Prompt Engineer, Product Strategist, founder-style operator, Software Engineer, DevOps Engineer, Architect, ML Engineer, or AI Engineer.
+- Do not frame Tarun as AI-primary, prompt-focused, product-strategy-first, founder-style, software-engineering, DevOps, architecture, ML, or AI-engineering talent.
 - Do not imply Tarun owned production code, debugging, architecture, infrastructure implementation, deployment mechanics, technical root-cause fixes, or test automation implementation.
 
 ## Ownership Boundaries
@@ -63,13 +63,10 @@ Allowed public-safe facts include:
 
 Do not use as public facts without proof:
 
-- 95% SLA.
-- 250+ recovered orders/month.
-- 85% reduction.
-- 40% incident reduction.
-- Revenue, ARR, or business-impact numbers.
+- Unsupported SLA, recovery-volume, incident-reduction, or exact impact metrics.
+- Financial impact or business-impact numbers.
 - Exact incident reduction claims.
-- Unsanitized company/client/developer/stakeholder names.
+- Unsanitized company/client/individual collaborator identifiers.
 
 ## AI / Automation Rule
 

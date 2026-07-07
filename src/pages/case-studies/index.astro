@@ -28,6 +28,7 @@ const studies = (await getCollection("case-studies")).sort((a, b) => a.data.orde
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}
+              featured={study.data.order === 1}
             />
           ))
         }

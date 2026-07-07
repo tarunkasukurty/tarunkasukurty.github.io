@@ -2,6 +2,7 @@
 title: "Delivery Process, Handover & Junior PM Enablement"
 eyebrow: "Focused case study"
 summary: "Shows how documentation, tracker hygiene, handover patterns, and junior PM enablement helped keep a high-volume delivery environment consistent."
+intro: "This case study shows how PM operating systems supported more consistent day-to-day delivery: clearer tracker hygiene, handover notes, recurring review patterns, and support for junior PMs during defined periods."
 order: 3
 featured: true
 proofPoints:
@@ -16,7 +17,7 @@ problem:
   - "Junior PM support needed enough structure to be useful without blurring accountability."
 myRole:
   - "Owned PM operating rhythm, documentation, tracker hygiene, handover patterns, junior PM enablement, and stakeholder communication standards."
-  - "Onboarded and supported junior PMs while accountability remained with me."
+  - "Guided and supported junior PMs while accountability remained with me."
 engineersOwned:
   - "Production code"
   - "Technical implementation"
@@ -29,7 +30,7 @@ constraints:
 actions:
   - "Built workflow documentation and delivery references."
   - "Created review checklists and escalation patterns."
-  - "Directed junior PMs on daily delivery follow-up."
+  - "Supported junior PMs on daily delivery follow-up."
   - "Standardized tracker hygiene and stakeholder update patterns."
 process:
   - "Document workflows and recurring delivery steps."
@@ -44,5 +45,9 @@ shows:
   - "Can build PM operating systems for distributed delivery."
   - "Can reduce repeated context by turning delivery knowledge into documentation."
   - "Can support team scale without claiming engineering or architecture ownership."
-safetyNote: "No headcount leverage or productivity metric is claimed without evidence."
+artifacts:
+  - label: "Handover and tracker sample"
+    href: "/artifacts/handover-tracker-sample.html"
+    description: "Recreated example of tracker hygiene, handover notes, and support patterns."
+safetyNote: "Includes PM process ownership, documentation, handover support, and junior PM enablement. It does not claim productivity metrics or engineering ownership."
 ---

@@ -5,6 +5,7 @@ Tarun_PM_Resume_ATS.pdf
 Tarun_PM_Resume_Final.md
 *.docx
 *.pdf
+!public/resume/*.pdf
 .DS_Store
 node_modules/
 dist/

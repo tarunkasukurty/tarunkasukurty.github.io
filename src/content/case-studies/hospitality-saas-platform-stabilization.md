@@ -2,6 +2,7 @@
 title: "Hospitality SaaS Platform Stabilization"
 eyebrow: "Flagship case study"
 summary: "Coordinated delivery and stabilization for a complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces."
+intro: "This case study shows real delivery coordination in a high-pressure SaaS environment: turning scattered work, rollout risk, incident follow-up, and stakeholder pressure into a clearer PM operating rhythm while engineers owned technical implementation."
 order: 1
 featured: true
 proofPoints:
@@ -38,11 +39,13 @@ constraints:
 actions:
   - "Structured intake, prioritization, assignment, staging, release, and review flows."
   - "Coordinated release readiness across multiple surfaces."
+  - "Kept payment reconciliation, order reliability, POS/PMS sync, caching, security, and regional rollout issues visible through owner, priority, status, risk, and next-action tracking."
+  - "Sequenced re-platforming and rollout follow-up as PM coordination work while engineers owned technical implementation details."
   - "Tracked incident, hotfix, RCA, and permanent-fix follow-through."
   - "Built documentation and handover material so delivery did not depend on repeated verbal context."
 process:
   - "Capture delivery work in a structured tracker with owner, priority, status, and next action."
-  - "Move work through testing and staging before production release."
+  - "Coordinate work through QA/staging gates before production release."
   - "Coordinate deployment surfaces separately while keeping stakeholder visibility intact."
   - "Follow urgent issues with RCA or permanent-fix tracking when risk repeated."
 outcomes:
@@ -50,11 +53,18 @@ outcomes:
   - "Improved stakeholder clarity."
   - "Improved delivery visibility."
   - "Improved handover and junior PM enablement."
-  - "Helped reduce repeat incident patterns through RCA follow-up, stated qualitatively only."
+  - "Created clearer visibility and follow-through around recurring incident patterns, stated qualitatively only."
 shows:
   - "Can bring order to complex SaaS delivery."
   - "Can coordinate client-facing technical work without claiming engineering ownership."
   - "Can manage release and incident pressure calmly."
   - "Can build documentation and operating rhythm for distributed delivery."
-safetyNote: "Public-safe summary. No real client names, company identifiers, private operational references, or confidential implementation details are used."
+artifacts:
+  - label: "Release readiness snapshot"
+    href: "/artifacts/release-readiness-snapshot.html"
+    description: "Recreated example of gates, owners, risks, and next actions."
+  - label: "Incident/RCA coordination flow"
+    href: "/artifacts/incident-rca-flow.html"
+    description: "Recreated flow for intake, triage, QA, release, and RCA follow-through."
+safetyNote: "Sanitized summary of delivery coordination, release governance, incident follow-through, documentation, and stakeholder communication. Technical implementation stayed with engineers."
 ---

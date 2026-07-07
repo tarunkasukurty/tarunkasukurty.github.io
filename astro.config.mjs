@@ -1,9 +1,7 @@
 import { defineConfig } from "astro/config";
 
-// TODO: Replace SITE_URL and BASE_PATH during deployment once the GitHub
-// username/repository or custom domain is final.
-const site = process.env.SITE_URL || "https://example.github.io";
-const base = process.env.BASE_PATH || "/";
+const site = process.env.SITE_URL || "https://tarunkasukurty.github.io";
+const base = process.env.BASE_PATH || "/project-manager-portfolio-2026";
 
 export default defineConfig({
   site,

@@ -22,10 +22,11 @@ const studies = (await getCollection("case-studies"))
     <div class="container stack">
       <div class="section-heading">
         <p class="eyebrow">Proof snapshot</p>
-        <h2>Delivery scale without inflated claims</h2>
+        <h2>Delivery proof, clearly scoped</h2>
         <p>
-          The site uses only public-safe, recruiter-readable proof points and keeps unsupported
-          reduction, business-impact, SLA, and engineering ownership claims out of public copy.
+          Real delivery work across hotel properties, payment flows, integrations, releases,
+          incidents, documentation, and handover, framed around PM coordination rather than
+          engineering ownership.
         </p>
       </div>
       <ProofCards />
@@ -42,7 +43,7 @@ const studies = (await getCollection("case-studies"))
         <h2>Three ways to inspect the delivery work</h2>
         <p>
           Each case study separates PM coordination from engineer-owned implementation and uses
-          public-safe labels only.
+          recruiter-readable labels only.
         </p>
       </div>
       <div class="grid three">
@@ -54,6 +55,7 @@ const studies = (await getCollection("case-studies"))
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}
+              featured={study.data.order === 1}
             />
           ))
         }

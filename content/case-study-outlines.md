@@ -1,8 +1,8 @@
 # Case Study Outlines
 
-Status: implementation-ready planning outline, public-safe draft, needs artifact links.
+Status: implementation-ready planning outline with recreated artifact links.
 
-These outlines support the Remote Technical / Delivery Project Manager portfolio. They must stay public-safe and must not expose client names, company names, developer names, stakeholder names, task IDs, internal URLs, credentials, or sensitive architecture details.
+These outlines support the Remote Technical / Delivery Project Manager portfolio. They must stay sanitized and must not expose client names, company names, individual collaborator identifiers, internal work-item identifiers, internal links, credentials, or sensitive architecture details.
 
 ## A. Hospitality SaaS Platform Stabilization
 
@@ -88,7 +88,7 @@ Issue capture, severity/impact framing, owner assignment, staging/production tra
 
 ### Outcome
 
-Closed a payment reconciliation failure mode and improved incident follow-through. Do not use recovery volume or percentage reduction without proof.
+Coordinated follow-through on a payment reconciliation failure mode and improved incident follow-through. Do not use recovery volume or percentage reduction without proof.
 
 ### What This Shows About Me
 
@@ -125,7 +125,7 @@ Owned PM operating rhythm, documentation, tracker hygiene, handover patterns, ju
 
 - Built workflow documentation and delivery references.
 - Created review checklists and escalation patterns.
-- Directed junior PMs on daily delivery follow-up.
+- Supported junior PMs on daily delivery follow-up.
 - Standardized tracker hygiene and stakeholder update patterns.
 
 ### Delivery System / Process

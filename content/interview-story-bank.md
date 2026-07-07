@@ -8,11 +8,11 @@ Prepare concise, interview-defensible stories for remote Technical / Delivery PM
 
 ## Story Rules
 
-- Keep the main identity delivery-PM-first, not AI-first.
+- Keep the main identity delivery-PM-first, not AI-primary.
 - Separate Tarun-owned PM work from engineer-owned technical work.
 - Keep all metrics approximate unless verified.
 - Use public-safe names only.
-- Do not expose client names, company names, developer names, stakeholder names, task IDs, internal URLs, credentials, or sensitive architecture details.
+- Do not expose client names, company names, individual collaborator identifiers, internal work-item identifiers, internal links, credentials, or sensitive architecture details.
 
 ## Story Prompts
 
@@ -26,9 +26,9 @@ Answer shape:
 - I work well between client stakeholders, engineers, QA, and release pressure.
 - My strongest proof is stabilization, incident follow-through, documentation, and stakeholder clarity.
 
-### Why not AI-first PM anymore?
+### Why not AI-primary PM anymore?
 
-Prompt: Explain the positioning pivot away from AI-first language.
+Prompt: Explain the positioning pivot away from AI-primary language.
 
 Answer shape:
 
@@ -57,7 +57,7 @@ Answer shape:
 - Payment confirmation/reconciliation failure mode.
 - Coordinated owner clarity, staging, production follow-up, and stakeholder communication.
 - Engineers implemented technical fixes.
-- Outcome: closed the failure mode; no recovery numbers unless proven.
+- Outcome: coordinated follow-through on the failure mode; no recovery numbers unless proven.
 
 ### Re-platforming delivery coordination
 
@@ -67,7 +67,7 @@ Answer shape:
 
 - Major platform transition work happened during the engagement.
 - My role was sequencing, risk visibility, testing readiness, fallback awareness, and rollout communication.
-- Engineers owned architecture and implementation.
+- Architecture and implementation stayed with engineers.
 - Keep sensitive architecture details sanitized.
 
 ### Junior PM enablement
@@ -77,7 +77,7 @@ Prompt: Explain how you scaled delivery support.
 Answer shape:
 
 - 2 junior PMs supported day-to-day delivery during specific periods.
-- I onboarded/directed them while accountability remained with me.
+- I guided and supported them while accountability remained with me.
 - Documentation, tracker hygiene, checklists, and escalation rules helped maintain delivery consistency.
 
 ### Incident/RCA follow-through

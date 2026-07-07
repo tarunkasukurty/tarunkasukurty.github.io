@@ -1,10 +1,12 @@
 export const siteMeta = {
   name: "Tarun Trilochan Kasukurty",
-  title: "Remote Technical / Delivery Project Manager",
+  title: "Remote Technical / Delivery PM",
   description:
     "Portfolio for a Remote Technical / Delivery Project Manager focused on complex SaaS delivery, release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
-  emailStatus: "Contact details available on request",
-  resumeStatus: "Resume available on request"
+  email: "tarunkasukurty@gmail.com",
+  emailHref: "mailto:tarunkasukurty@gmail.com",
+  resumeHref: "/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf",
+  resumeLabel: "Download resume"
 };
 
 export const navItems = [
@@ -18,17 +20,17 @@ export const navItems = [
 export const proofCards = [
   {
     value: "~25 months",
-    label: "Primary accountable PM",
+    label: "Primary PM on one SaaS engagement",
     detail: "Coordinated a complex hospitality SaaS engagement through delivery, rollout, and stabilization."
   },
   {
     value: "240+",
-    label: "Hotel properties",
-    detail: "Supported public-safe delivery scale across a global hotel platform."
+    label: "Hotel properties supported",
+    detail: "Supported delivery scale across a global hotel platform."
   },
   {
     value: "5+ surfaces",
-    label: "Release coordination",
+    label: "Release surfaces coordinated",
     detail: "Managed visibility across web, mobile, dashboard, integrations, and regional rollout surfaces."
   }
 ];
@@ -49,7 +51,7 @@ export const ownership = {
 };
 
 export const homepage = {
-  heroHeadline: "Remote Technical / Delivery Project Manager for complex SaaS delivery",
+  heroHeadline: "Remote Technical / Delivery PM for complex SaaS projects",
   subheadline:
     "I help software teams deliver and stabilize client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.",
   shortAbout:

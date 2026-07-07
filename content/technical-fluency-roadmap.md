@@ -1,10 +1,10 @@
 # Delivery PM Capability Roadmap
 
-Status: proof exists in real delivery work, artifacts and public-safe examples still need extraction.
+Status: proof exists in real delivery work; first recreated public-safe artifacts now exist, with more screenshots/examples still optional.
 
 ## Purpose
 
-This roadmap makes Technical / Delivery PM capability visible without positioning Tarun as a software engineer, DevOps engineer, architect, product strategist, founder, or AI-first PM.
+This roadmap makes Technical / Delivery PM capability visible without positioning Tarun as a software engineer, DevOps engineer, architect, product strategist, founder, or AI-primary PM.
 
 ## Capability Clusters
 
@@ -91,12 +91,12 @@ Status: secondary, scope VERIFY.
 
 ## Public Proof To Extract
 
-- Sanitized delivery tracker screenshot or recreated artifact.
-- Release readiness checklist.
-- Incident/RCA flow example.
+- Sanitized delivery tracker screenshot or additional recreated artifact.
+- Release readiness checklist: first recreated public-safe snapshot added.
+- Incident/RCA flow example: first recreated public-safe flow added.
 - Stakeholder update sample.
-- Handover checklist.
-- Junior PM enablement example.
+- Handover checklist: first recreated public-safe handover/tracker sample added.
+- Junior PM enablement example: first recreated public-safe support pattern added.
 - Case-study diagrams with private details removed.
 
 ## Claim Safety Notes
@@ -104,5 +104,4 @@ Status: secondary, scope VERIFY.
 - Use Technical / Delivery PM language.
 - Do not claim engineering, architecture, infrastructure, DevOps, ML, or AI ownership.
 - Keep exact metrics hedged unless evidence exists.
-- Sanitize private names, task IDs, URLs, credentials, and architecture details.
-
+- Sanitize private names, internal identifiers, links, credentials, and architecture details.

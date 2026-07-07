@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
   <title id="title">Delivery operating system map</title>
-  <desc id="desc">A public-safe workflow from intake through release readiness, incident follow-through, documentation, and stakeholder clarity.</desc>
+  <desc id="desc">A delivery workflow from intake through release readiness, incident follow-through, documentation, and stakeholder clarity.</desc>
   <rect width="760" height="620" fill="#111922"/>
   <g fill="none" stroke="#263847" stroke-width="1">
     <path d="M70 84h620M70 184h620M70 284h620M70 384h620M70 484h620"/>
@@ -8,7 +8,7 @@
   </g>
   <rect x="54" y="44" width="652" height="532" rx="22" fill="#151f29" stroke="#334756" stroke-width="2"/>
   <text x="82" y="96" fill="#f4f7f9" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Delivery operating system</text>
-  <text x="82" y="126" fill="#9fb0bf" font-family="Inter, Arial, sans-serif" font-size="16">Public-safe PM workflow: structure, visibility, review gates, and follow-through</text>
+  <text x="82" y="126" fill="#9fb0bf" font-family="Inter, Arial, sans-serif" font-size="16">PM workflow: structure, visibility, review gates, and follow-through</text>
   <g font-family="Inter, Arial, sans-serif">
     <g transform="translate(82 172)">
       <rect width="260" height="82" rx="12" fill="#1b2b36" stroke="#66d0a4" stroke-opacity=".6"/>

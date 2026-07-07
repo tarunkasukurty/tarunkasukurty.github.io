@@ -14,8 +14,19 @@ import { withBase } from "@lib/paths";
       </p>
     </div>
     <div class="stack">
-      <p>{siteMeta.emailStatus} for relevant remote Technical / Delivery PM opportunities.</p>
-      <a class="button primary" href={withBase("/contact/")}>Contact details</a>
+      <p>Email is the primary contact path for relevant remote Technical / Delivery PM roles.</p>
+      <p class="contact-line">{siteMeta.email}</p>
+      <div class="button-row">
+        <a class="button primary" href={siteMeta.emailHref}>Email me</a>
+        <a class="button" href={withBase(siteMeta.resumeHref)}>Download resume</a>
+      </div>
     </div>
   </div>
 </section>
+
+<style>
+  .contact-line {
+    color: var(--text);
+    font-weight: 800;
+  }
+</style>

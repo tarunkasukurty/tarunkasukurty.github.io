@@ -1,20 +1,31 @@
 ---
-import { homepage, roleFit } from "@data/site";
+import { homepage, proofCards, roleFit, siteMeta } from "@data/site";
 import { withBase } from "@lib/paths";
 ---
 
 <section class="hero section">
   <div class="container hero-grid">
     <div class="stack">
-      <p class="eyebrow">Remote Technical / Delivery Project Manager</p>
+      <p class="eyebrow">Remote Technical / Delivery PM</p>
       <h1>{homepage.heroHeadline}</h1>
       <p class="lead">{homepage.subheadline}</p>
       <div class="button-row">
         <a class="button primary" href={withBase("/case-studies/")}>View case studies</a>
-        <a class="button" href={withBase("/resume/")}>Resume status</a>
+        <a class="button" href={withBase(siteMeta.resumeHref)}>Download resume</a>
+        <a class="button" href={siteMeta.emailHref}>Email me</a>
       </div>
       <div class="meta-row">
         {roleFit.map((role) => <span class="pill">{role}</span>)}
+      </div>
+      <div class="hero-proof">
+        {
+          proofCards.map((proof) => (
+            <span>
+              <strong>{proof.value}</strong>
+              {proof.label}
+            </span>
+          ))
+        }
       </div>
     </div>
     <aside class="panel visual-card" aria-label="Delivery operating system overview">
@@ -25,12 +36,12 @@ import { withBase } from "@lib/paths";
 
 <style>
   .hero {
-    padding-top: 88px;
+    padding-top: 64px;
   }
 
   .hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
     gap: 30px;
     align-items: center;
   }
@@ -45,12 +56,42 @@ import { withBase } from "@lib/paths";
     height: auto;
   }
 
+  .hero-proof {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    max-width: 760px;
+  }
+
+  .hero-proof span {
+    display: grid;
+    gap: 2px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .hero-proof strong {
+    color: var(--text);
+    font-size: 1.28rem;
+    line-height: 1;
+  }
+
   @media (max-width: 920px) {
     .hero {
       padding-top: 52px;
     }
 
     .hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .hero-proof {
       grid-template-columns: 1fr;
     }
   }

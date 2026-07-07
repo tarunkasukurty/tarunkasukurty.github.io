@@ -1,7 +1,8 @@
 ---
 import Layout from "@layouts/Layout.astro";
 import ContactCTA from "@components/ContactCTA.astro";
-import { roleFit } from "@data/site";
+import { roleFit, siteMeta } from "@data/site";
+import { withBase } from "@lib/paths";
 ---
 
 <Layout title="Contact">
@@ -19,12 +20,17 @@ import { roleFit } from "@data/site";
         </div>
       </div>
       <aside class="panel pad stack">
-        <p class="eyebrow">Contact status</p>
-        <h2>Contact details available on request</h2>
+        <p class="eyebrow">Contact</p>
+        <h2>Email is the fastest path</h2>
         <p>
-          I am open to remote Technical / Delivery PM conversations. Contact details can be shared
-          directly for relevant roles while this public site avoids publishing private resume data.
+          Use email for remote Technical / Delivery PM, SaaS implementation, release coordination,
+          and process-heavy product operations conversations.
         </p>
+        <p class="contact-line">{siteMeta.email}</p>
+        <div class="button-row">
+          <a class="button primary" href={siteMeta.emailHref}>Email me</a>
+          <a class="button" href={withBase(siteMeta.resumeHref)}>Download resume</a>
+        </div>
       </aside>
     </div>
   </section>
@@ -35,3 +41,10 @@ import { roleFit } from "@data/site";
     </div>
   </section>
 </Layout>
+
+<style>
+  .contact-line {
+    color: var(--text);
+    font-weight: 800;
+  }
+</style>

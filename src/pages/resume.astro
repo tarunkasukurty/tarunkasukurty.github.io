@@ -1,7 +1,7 @@
 ---
 import Layout from "@layouts/Layout.astro";
 import ResumeCTA from "@components/ResumeCTA.astro";
-import { operatingProof } from "@data/site";
+import { operatingProof, roleFit } from "@data/site";
 ---
 
 <Layout title="Resume">
@@ -9,12 +9,14 @@ import { operatingProof } from "@data/site";
     <div class="container split">
       <div class="stack">
         <p class="eyebrow">Resume</p>
-        <h1>Resume available on request</h1>
+        <h1>Resume for remote Technical / Delivery PM roles</h1>
         <p class="lead">
-          I share the current resume directly for relevant remote Technical / Delivery PM
-          opportunities. This public site keeps resume files out of the static build until a
-          public copy is intentionally published.
+          Download the current resume and scan the strongest proof points for SaaS delivery,
+          release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.
         </p>
+        <div class="meta-row">
+          {roleFit.map((role) => <span class="pill">{role}</span>)}
+        </div>
         <div class="meta-row">
           {operatingProof.map((item) => <span class="pill">{item}</span>)}
         </div>

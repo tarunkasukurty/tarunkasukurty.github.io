@@ -18,7 +18,7 @@ TBD: Define a delivery PM workflow problem that is realistic and public-safe, su
 
 ## Context
 
-TBD: Use fictional or sanitized sample data only. Do not use client names, task IDs, internal URLs, raw tickets, credentials, or confidential architecture details.
+TBD: Use fictional or sanitized sample data only. Do not use client names, internal work-item identifiers, internal links, raw tickets, credentials, or confidential architecture details.
 
 ## Workflow
 
@@ -55,7 +55,7 @@ TBD: Normal intake, missing context, ambiguous priority, bad categorization, inv
 - Leaking private data.
 - Overstating certainty.
 - Creating a recommendation without enough evidence.
-- Making the portfolio look AI-first instead of delivery-PM-first.
+- Making the portfolio look AI-primary instead of delivery-PM-first.
 
 ## Limitations
 

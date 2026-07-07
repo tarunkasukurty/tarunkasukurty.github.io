@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Release Readiness Snapshot | Tarun Kasukurty</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --bg: #0b1117;
+        --panel: #151f29;
+        --text: #f4f7f9;
+        --muted: #9fb0bf;
+        --line: rgba(170, 190, 205, 0.2);
+        --accent: #66d0a4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+      }
+
+      main {
+        width: min(1080px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      h1,
+      h2 {
+        margin: 0;
+        line-height: 1.1;
+      }
+
+      p {
+        color: var(--muted);
+      }
+
+      .eyebrow {
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .stack {
+        display: grid;
+        gap: 18px;
+      }
+
+      .panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+        background: var(--panel);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+
+      th,
+      td {
+        border-bottom: 1px solid var(--line);
+        padding: 12px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        color: var(--text);
+        font-size: 0.86rem;
+      }
+
+      td {
+        color: var(--muted);
+      }
+
+      tr:last-child td {
+        border-bottom: 0;
+      }
+
+      @media (max-width: 720px) {
+        table,
+        thead,
+        tbody,
+        tr,
+        th,
+        td {
+          display: block;
+        }
+
+        thead {
+          display: none;
+        }
+
+        tr {
+          border-bottom: 1px solid var(--line);
+          padding: 10px 0;
+        }
+
+        td {
+          border: 0;
+        }
+
+        td::before {
+          display: block;
+          color: var(--text);
+          content: attr(data-label);
+          font-weight: 800;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stack">
+      <a href="../">Back to portfolio</a>
+      <header class="stack">
+        <p class="eyebrow">Recreated artifact</p>
+        <h1>Release Readiness Snapshot</h1>
+        <p>
+          A sanitized example of the release gates and visibility structure used for complex
+          hospitality SaaS delivery. This is a recreated artifact for portfolio review, not a raw
+          client document.
+        </p>
+      </header>
+
+      <section class="panel stack">
+        <h2>How To Inspect This</h2>
+        <p>
+          Look for the release gates, PM-visible risk fields, ownership split, and next-action
+          language. This proves delivery governance and stakeholder visibility, not engineering
+          implementation. Client names, internal work-item identifiers, vendor names, dates, links, and architecture details
+          are intentionally sanitized.
+        </p>
+      </section>
+
+      <section class="panel stack">
+        <h2>Release Gate View</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Surface</th>
+              <th>Gate</th>
+              <th>PM visibility</th>
+              <th>Engineering / QA ownership</th>
+              <th>Next action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Surface">Guest web / PWA</td>
+              <td data-label="Gate">QA pass, staging review, stakeholder note</td>
+              <td data-label="PM visibility">Owner, priority, affected property group, release status</td>
+              <td data-label="Engineering / QA ownership">Implementation, debugging, test execution</td>
+              <td data-label="Next action">Confirm regression notes before release window</td>
+            </tr>
+            <tr>
+              <td data-label="Surface">Dashboard / operations</td>
+              <td data-label="Gate">Role check, workflow review, approval note</td>
+              <td data-label="PM visibility">Open blockers, approval owner, communication timing</td>
+              <td data-label="Engineering / QA ownership">Code changes, validation, deployment mechanics</td>
+              <td data-label="Next action">Send concise release-readiness update</td>
+            </tr>
+            <tr>
+              <td data-label="Surface">Payment / integration flow</td>
+              <td data-label="Gate">Callback check, order-state review, fallback path</td>
+              <td data-label="PM visibility">Risk level, stakeholder impact, RCA follow-up if repeated</td>
+              <td data-label="Engineering / QA ownership">Technical diagnosis and remediation</td>
+              <td data-label="Next action">Track permanent-fix owner and ETA</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="panel stack">
+        <h2>What This Shows</h2>
+        <p>
+          The PM contribution is not production implementation. It is release visibility,
+          sequencing, blocker follow-through, stakeholder clarity, and keeping each owner clear
+          before changes move forward.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

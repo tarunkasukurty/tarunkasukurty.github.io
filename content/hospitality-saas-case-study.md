@@ -1,6 +1,6 @@
 # Hospitality SaaS Platform Stabilization
 
-Status: flagship v1 case study, public-safe draft, needs artifact links.
+Status: flagship v1 case study, sanitized summary with recreated artifact links.
 
 Positioning: real-work Technical / Delivery PM proof. This is not an AI implementation case study.
 
@@ -14,7 +14,7 @@ This case study shows delivery maturity under real SaaS operating pressure: rele
 
 The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and POS/PMS integrations for hotel properties across multiple regions.
 
-Public-safe scale:
+Sanitized scale:
 
 - ~25 months as primary accountable PM.
 - 240+ hotel properties supported.
@@ -92,7 +92,7 @@ The delivery system was built around clarity, staged movement, and follow-throug
 
 ### Payment Reliability Coordination
 
-Payment callbacks could create a failure mode where a guest payment needed reconciliation against order confirmation. I initiated and coordinated a payment-status reconciliation approach across relevant gateways, worked with engineers through staging and production follow-up, and helped close the unconfirmed-paid-order failure mode.
+Payment callbacks could create a failure mode where a guest payment needed reconciliation against order confirmation. I coordinated payment-status reconciliation follow-through across relevant gateway flows, worked with engineers through staging and production follow-up, and kept the unconfirmed-paid-order failure mode visible until remediation follow-up was complete.
 
 No recovery volume or percentage reduction is used publicly without proof.
 
@@ -128,13 +128,13 @@ Public-safe framing:
 
 - Release discipline improved through clearer staging and review gates.
 - Stakeholder clarity improved through structured updates.
-- Recurring delivery risk was reduced through RCA follow-through and permanent-fix tracking.
+- Recurring delivery risk became more visible through RCA follow-through and permanent-fix tracking.
 
 Do not use exact incident reduction claims without incident trend evidence.
 
 ## Handover & Junior PM Enablement
 
-During specific periods, 2 junior PMs supported day-to-day delivery. I onboarded and directed them while remaining accountable for delivery outcomes.
+During specific periods, 2 junior PMs supported day-to-day delivery. I guided and supported them while remaining accountable for delivery outcomes.
 
 Enablement work included:
 
@@ -148,15 +148,15 @@ This shows remote-ready PM operating discipline: fewer repeated explanations, cl
 
 ## Outcomes
 
-Public-safe outcomes:
+Sanitized outcomes:
 
-- Closed a payment reconciliation failure mode.
+- Coordinated follow-through on a payment reconciliation failure mode.
 - Improved release discipline.
-- Standardized retry, staging, and escalation flows.
+- Standardized staging, escalation, and review visibility patterns.
 - Improved delivery visibility.
 - Improved stakeholder clarity.
 - Improved handover and junior PM enablement.
-- Reduced repeat incidents through RCA follow-up, stated qualitatively only.
+- Created clearer visibility and follow-through around recurring incident patterns, stated qualitatively only.
 
 Do not use unsupported numerical reductions.
 
@@ -172,7 +172,7 @@ This case study shows that I can:
 - Build documentation and operating rhythm that helps a distributed team move consistently.
 - Support remote Technical / Delivery PM, SaaS implementation PM, client delivery PM, release coordinator, and process-heavy product operations roles.
 
-## Public-Safe Proof Points
+## Sanitized Proof Points
 
 - ~25 months as primary accountable PM.
 - 240+ hotel properties supported.
@@ -189,16 +189,13 @@ This case study shows that I can:
 
 - Real client name.
 - Real delivery company name.
-- Developer names.
-- Stakeholder names.
-- Task IDs.
-- Internal URLs.
+- Individual engineer identifiers.
+- Individual stakeholder identifiers.
+- Internal work-item identifiers.
+- Internal links.
 - Credentials.
 - Confidential architecture diagrams or sensitive architecture details.
-- 95% SLA.
-- 250+ recovered orders/month.
-- 85% reduction.
-- 40% incident reduction.
+- Unsupported SLA, recovery-volume, incident-reduction, or exact impact metrics.
 - Any exact incident reduction claim without incident trend evidence.
-- Any revenue, ARR, or business-impact number without evidence.
+- Any financial-impact or business-impact number without evidence.
 - Any claim that I owned production code, architecture, infrastructure implementation, deployment mechanics, debugging, root-cause technical fixes, or test automation implementation.

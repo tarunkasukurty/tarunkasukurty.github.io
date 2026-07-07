@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -23,9 +23,8 @@ jobs:
       - name: Install, build, and upload
         uses: withastro/action@v6
         env:
-          # TODO: Set SITE_URL and BASE_PATH once the final GitHub Pages URL is known.
-          SITE_URL: https://example.github.io
-          BASE_PATH: /
+          SITE_URL: https://tarunkasukurty.github.io
+          BASE_PATH: /project-manager-portfolio-2026
 
   deploy:
     needs: build

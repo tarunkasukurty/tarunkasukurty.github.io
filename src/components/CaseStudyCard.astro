@@ -7,12 +7,13 @@ interface Props {
   summary: string;
   proofPoints: string[];
   href: string;
+  featured?: boolean;
 }
 
-const { title, eyebrow, summary, proofPoints, href } = Astro.props;
+const { title, eyebrow, summary, proofPoints, href, featured = false } = Astro.props;
 ---
 
-<article class="case-card panel pad">
+<article class={featured ? "case-card panel pad featured" : "case-card panel pad"}>
   <div class="stack">
     <p class="eyebrow">{eyebrow}</p>
     <h3>{title}</h3>
@@ -27,12 +28,24 @@ const { title, eyebrow, summary, proofPoints, href } = Astro.props;
 <style>
   .case-card {
     display: grid;
-    min-height: 430px;
+    min-height: 360px;
     align-content: space-between;
     gap: 22px;
   }
 
+  .case-card.featured {
+    grid-column: span 2;
+  }
+
   h3 {
     font-size: 1.55rem;
+  }
+
+  @media (max-width: 860px) {
+    .case-card,
+    .case-card.featured {
+      grid-column: auto;
+      min-height: auto;
+    }
   }
 </style>

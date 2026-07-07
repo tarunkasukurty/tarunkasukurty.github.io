@@ -2,6 +2,7 @@
 title: "Incident / RCA / Payment Reliability Coordination"
 eyebrow: "Focused case study"
 summary: "Shows how production-pressure coordination, payment reliability follow-through, stakeholder clarity, and RCA discipline were handled without claiming ownership of technical fixes."
+intro: "This focused case study highlights PM follow-through around sensitive payment and order flows: clarifying affected surface, stakeholder impact, priority, owner, status, and RCA next steps while engineering handled debugging and remediation."
 order: 2
 featured: true
 proofPoints:
@@ -32,7 +33,7 @@ actions:
   - "Tracked payment, POS sync, duplicate order, PWA caching/white-screen, security, and rollout issues through hotfix/RCA lanes."
   - "Coordinated staging and production follow-up while engineers handled technical implementation."
 process:
-  - "Capture issue and stakeholder impact."
+  - "Capture affected surface, stakeholder impact, and current operational risk."
   - "Identify owner, priority, affected surface, mitigation, and next action."
   - "Coordinate engineering/QA follow-up through staging and production."
   - "Track RCA or permanent-fix work when the issue was recurring or high risk."
@@ -44,5 +45,9 @@ shows:
   - "Can handle production pressure as a PM."
   - "Can create follow-through while engineers own technical fixes."
   - "Can communicate risk clearly without overclaiming technical ownership."
-safetyNote: "No recovery volume, SLA percentage, incident reduction percentage, financial-impact, or business-impact claims are used."
+artifacts:
+  - label: "Incident/RCA coordination flow"
+    href: "/artifacts/incident-rca-flow.html"
+    description: "Recreated flow for sensitive payment/order issue follow-through."
+safetyNote: "Includes incident coordination, payment reconciliation follow-through, RCA tracking, and stakeholder communication. It does not claim technical fixes or unsupported impact metrics."
 ---
