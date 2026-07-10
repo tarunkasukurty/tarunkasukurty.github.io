@@ -1,7 +1,6 @@
 ---
 import Layout from "@layouts/Layout.astro";
-import ContactCTA from "@components/ContactCTA.astro";
-import { roleFit, siteMeta } from "@data/site";
+import { siteMeta } from "@data/site";
 import { withBase } from "@lib/paths";
 ---
 
@@ -15,29 +14,24 @@ import { withBase } from "@lib/paths";
           Best-fit roles involve client-facing SaaS delivery, technical coordination, release
           discipline, incident/RCA follow-through, documentation, and stakeholder clarity.
         </p>
-        <div class="meta-row">
-          {roleFit.map((role) => <span class="pill">{role}</span>)}
-        </div>
+        <p>
+          I am especially interested in teams that need a remote PM to bring structure to complex
+          delivery work while partnering closely with engineering and client stakeholders.
+        </p>
       </div>
       <aside class="panel pad stack">
-        <p class="eyebrow">Contact</p>
-        <h2>Email is the fastest path</h2>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Start with a short email</h2>
         <p>
-          Use email for remote Technical / Delivery PM, SaaS implementation, release coordination,
-          and process-heavy product operations conversations.
+          Share the role, team context, and the delivery challenge you are hiring for. I will reply
+          directly.
         </p>
-        <p class="contact-line">{siteMeta.email}</p>
+        <a class="contact-line" href={siteMeta.emailHref}>{siteMeta.email}</a>
         <div class="button-row">
           <a class="button primary" href={siteMeta.emailHref}>Email me</a>
           <a class="button" href={withBase(siteMeta.resumeHref)}>Download resume</a>
         </div>
       </aside>
-    </div>
-  </section>
-
-  <section class="section compact">
-    <div class="container">
-      <ContactCTA />
     </div>
   </section>
 </Layout>
@@ -46,5 +40,10 @@ import { withBase } from "@lib/paths";
   .contact-line {
     color: var(--text);
     font-weight: 800;
+  }
+
+  .contact-line:hover,
+  .contact-line:focus-visible {
+    color: var(--accent);
   }
 </style>

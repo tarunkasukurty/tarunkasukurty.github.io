@@ -5,15 +5,13 @@ export const siteMeta = {
     "Portfolio for a Remote Technical / Delivery Project Manager focused on complex SaaS delivery, release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
   email: "tarunkasukurty@gmail.com",
   emailHref: "mailto:tarunkasukurty@gmail.com",
-  resumeHref: "/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf",
-  resumeLabel: "Download resume"
+  resumeHref: "/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf"
 };
 
 export const navItems = [
   { label: "Home", href: "/" },
   { label: "Case Studies", href: "/case-studies/" },
   { label: "About", href: "/about/" },
-  { label: "Resume", href: "/resume/" },
   { label: "Contact", href: "/contact/" }
 ];
 
@@ -53,11 +51,7 @@ export const ownership = {
 export const homepage = {
   heroHeadline: "Remote Technical / Delivery PM for complex SaaS projects",
   subheadline:
-    "I help software teams deliver and stabilize client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.",
-  shortAbout:
-    "My strongest proof is real delivery work: coordinating engineers, QA, client stakeholders, release surfaces, incidents, handover, and documentation without blurring engineering ownership.",
-  aiNote:
-    "AI and automation appear only as secondary process-improvement examples. The portfolio is delivery-PM-first."
+    "I help software teams deliver and stabilize client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through."
 };
 
 export const roleFit = [

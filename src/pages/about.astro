@@ -1,7 +1,7 @@
 ---
 import Layout from "@layouts/Layout.astro";
 import OwnershipBoundaryBlock from "@components/OwnershipBoundaryBlock.astro";
-import { homepage, roleFit } from "@data/site";
+import { homepage } from "@data/site";
 ---
 
 <Layout title="About">
@@ -11,48 +11,50 @@ import { homepage, roleFit } from "@data/site";
         <p class="eyebrow">About</p>
         <h1>Calm delivery structure for complex SaaS work</h1>
         <p class="lead">{homepage.subheadline}</p>
-        <div class="meta-row">
-          {roleFit.map((role) => <span class="pill">{role}</span>)}
-        </div>
+        <p>
+          My role is to make priorities, dependencies, decisions, risks, and next steps clear enough
+          for distributed teams to keep moving.
+        </p>
       </div>
       <aside class="panel pad stack">
-        <p class="eyebrow">Operating style</p>
-        <h2>Remote-ready PM rhythm</h2>
+        <p class="eyebrow">Remote collaboration</p>
+        <h2>How I work remotely</h2>
         <ul class="list">
-          <li>Single source of truth in tracker-style delivery systems.</li>
-          <li>Written stakeholder summaries and approval gates.</li>
-          <li>Release readiness, incident/RCA, and permanent-fix follow-through.</li>
-          <li>Documentation and handover patterns that reduce repeated context.</li>
+          <li>Maintain a dependable source of truth for status, owners, dependencies, and decisions.</li>
+          <li>Use concise written updates so stakeholders can act across time zones.</li>
+          <li>Make escalation paths and approval gates visible before they become blockers.</li>
+          <li>Document handovers so progress does not depend on meeting attendance.</li>
         </ul>
       </aside>
     </div>
   </section>
 
   <section class="section compact">
-    <div class="container">
-      <OwnershipBoundaryBlock />
+    <div class="container split">
+      <div class="stack">
+        <p class="eyebrow">Operating style</p>
+        <h2>Delivery operating style</h2>
+        <p>
+          I turn complex delivery work into a practical operating rhythm: clarify scope, sequence
+          work, surface risk early, prepare release decisions, and follow incidents through RCA and
+          permanent-fix tracking.
+        </p>
+      </div>
+      <div class="panel pad stack">
+        <h3>What that looks like day to day</h3>
+        <ul class="list">
+          <li>Structured delivery tracking and decision-ready status summaries.</li>
+          <li>Clear coordination across engineering, QA, clients, and rollout stakeholders.</li>
+          <li>Release-readiness checks with visible owners and follow-up.</li>
+          <li>Documentation that supports handover and sustained delivery pace.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <section class="section compact">
-    <div class="container grid two">
-      <article class="panel pad stack">
-        <p class="eyebrow">What this portfolio is</p>
-        <h2>Technical / Delivery PM proof</h2>
-        <p>
-          The site is built around delivery maturity, stakeholder clarity, release discipline,
-          incident/RCA follow-through, documentation, and implementation support.
-        </p>
-      </article>
-      <article class="panel pad stack">
-        <p class="eyebrow">What this portfolio is not</p>
-        <h2>No inflated role positioning</h2>
-        <p>
-          AI/automation stays secondary. The site keeps role boundaries explicit and avoids
-          implying ownership of engineering implementation, infrastructure, architecture, or
-          executive product strategy.
-        </p>
-      </article>
+    <div class="container">
+      <OwnershipBoundaryBlock />
     </div>
   </section>
 </Layout>

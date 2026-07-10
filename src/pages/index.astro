@@ -5,9 +5,7 @@ import Hero from "@components/Hero.astro";
 import ProofCards from "@components/ProofCards.astro";
 import CaseStudyCard from "@components/CaseStudyCard.astro";
 import OwnershipBoundaryBlock from "@components/OwnershipBoundaryBlock.astro";
-import ResumeCTA from "@components/ResumeCTA.astro";
-import ContactCTA from "@components/ContactCTA.astro";
-import { homepage, operatingProof } from "@data/site";
+import { operatingProof } from "@data/site";
 import { caseStudyHref } from "@lib/paths";
 
 const studies = (await getCollection("case-studies"))
@@ -66,24 +64,6 @@ const studies = (await getCollection("case-studies"))
   <section class="section compact">
     <div class="container">
       <OwnershipBoundaryBlock />
-    </div>
-  </section>
-
-  <section class="section compact">
-    <div class="container split">
-      <div class="panel pad stack">
-        <p class="eyebrow">Short about</p>
-        <h2>Delivery PM first, automation second</h2>
-        <p>{homepage.shortAbout}</p>
-        <p>{homepage.aiNote}</p>
-      </div>
-      <ResumeCTA />
-    </div>
-  </section>
-
-  <section class="section compact">
-    <div class="container">
-      <ContactCTA />
     </div>
   </section>
 </Layout>
