@@ -22,9 +22,6 @@ jobs:
         uses: actions/checkout@v6
       - name: Install, build, and upload
         uses: withastro/action@v6
-        env:
-          SITE_URL: https://tarunkasukurty.github.io
-          BASE_PATH: /project-manager-portfolio-2026
 
   deploy:
     needs: build

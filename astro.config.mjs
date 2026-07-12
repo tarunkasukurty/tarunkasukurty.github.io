@@ -1,13 +1,10 @@
 import { defineConfig } from "astro/config";
 
-const site = process.env.SITE_URL || "https://tarunkasukurty.github.io";
-const base = process.env.BASE_PATH || "/project-manager-portfolio-2026";
-
 export default defineConfig({
-  site,
-  base,
+  site: "https://tarunkasukurty.github.io",
+  base: "/",
   redirects: {
-    "/resume/": `${base}/contact/`
+    "/resume/": "/contact/"
   },
   output: "static"
 });
