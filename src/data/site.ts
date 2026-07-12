@@ -35,7 +35,7 @@ export const proofCards = [
 
 export const operatingProof = [
   "7 payment gateways coordinated",
-  "6-8 POS/PMS integrations coordinated",
+  "6 POS integrations",
   "~10 engineers at peak",
   "2 junior PMs supported during specific periods",
   "300+ deployment items tracked"

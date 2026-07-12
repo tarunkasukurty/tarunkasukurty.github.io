@@ -8,7 +8,7 @@ These outlines support the Remote Technical / Delivery Project Manager portfolio
 
 ### Context
 
-Complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces.
+Complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, 6 POS integrations, and regional rollout surfaces.
 
 ### Problem
 
@@ -50,7 +50,7 @@ I can stabilize complex SaaS delivery, coordinate across technical teams, and ke
 - ~25 months primary accountable PM.
 - 240+ hotel properties.
 - 7 payment gateways.
-- 6-8 POS/PMS integrations.
+- 6 POS integrations.
 - 5+ deployment surfaces.
 - ~10 engineers at peak.
 - 300+ tracked deployment items as a defensible floor.

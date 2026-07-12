@@ -6,20 +6,20 @@ Positioning: real-work Technical / Delivery PM proof. This is not an AI implemen
 
 ## Summary
 
-I was the primary accountable PM for a complex multi-tenant hospitality SaaS platform delivered by a delivery agency for a hospitality SaaS client. Over ~25 months, I coordinated delivery and stabilization across guest-facing web/PWA, mobile/staff workflows, admin/dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces.
+I was the primary accountable PM for a complex multi-tenant hospitality SaaS platform delivered by a delivery agency for a hospitality SaaS client. Over ~25 months, I coordinated delivery and stabilization across guest-facing web/PWA, mobile/staff workflows, admin/dashboard surfaces, payment gateways, 6 POS integrations, and regional rollout surfaces.
 
 This case study shows delivery maturity under real SaaS operating pressure: release discipline, incident/RCA follow-through, stakeholder clarity, documentation, handover support, and coordination across engineering, QA, and client stakeholders.
 
 ## Context
 
-The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and POS/PMS integrations for hotel properties across multiple regions.
+The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and 6 POS integrations for hotel properties across multiple regions.
 
 Sanitized scale:
 
 - ~25 months as primary accountable PM.
 - 240+ hotel properties supported.
 - 7 payment gateways coordinated.
-- 6-8 POS/PMS integrations coordinated.
+- 6 POS integrations.
 - 5+ deployment surfaces.
 - Up to ~10 engineers at peak.
 - 2 junior PMs supported day-to-day during specific periods.
@@ -177,7 +177,7 @@ This case study shows that I can:
 - ~25 months as primary accountable PM.
 - 240+ hotel properties supported.
 - 7 payment gateways coordinated.
-- 6-8 POS/PMS integrations coordinated.
+- 6 POS integrations.
 - 5+ deployment surfaces.
 - ~10 engineers at peak.
 - 2 junior PMs supported during specific periods.

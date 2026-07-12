@@ -1,7 +1,7 @@
 ---
 title: "Hospitality SaaS Platform Stabilization"
 eyebrow: "Flagship engagement"
-summary: "Coordinated delivery and stabilization for a complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces."
+summary: "Coordinated delivery and stabilization for a complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, 6 POS integrations, and regional rollout surfaces."
 intro: "This case study shows real delivery coordination in a high-pressure SaaS environment: turning scattered work, rollout risk, incident follow-up, and stakeholder pressure into a clearer PM operating rhythm while engineers owned technical implementation."
 order: 1
 featured: true
@@ -9,11 +9,11 @@ proofPoints:
   - "~25 months as primary accountable PM"
   - "240+ hotel properties supported"
   - "7 payment gateways coordinated"
-  - "6-8 POS/PMS integrations coordinated"
+  - "6 POS integrations"
   - "5+ deployment surfaces"
   - "300+ deployment items tracked"
 context:
-  - "The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and POS/PMS integrations for hotel properties across multiple regions."
+  - "The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and 6 POS integrations for hotel properties across multiple regions."
   - "The work happened inside a delivery agency model, with client stakeholders, an engineering team, a QA team, and regional rollout surfaces."
 problem:
   - "Failures could affect guest orders, payments, service requests, staff workflows, and rollout reliability."

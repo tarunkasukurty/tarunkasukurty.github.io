@@ -21,7 +21,7 @@ Claims that can be used with approximate or careful wording:
 - ~25 months as primary accountable PM.
 - 240+ hotel properties, using public wording confirmed by user and supported by the available resume artifact.
 - 7 payment gateways coordinated.
-- 6-8 POS/PMS integrations coordinated.
+- 6 POS integrations.
 - 5+ deployment surfaces coordinated.
 - Up to ~10 engineers at peak.
 - 2 junior PMs supported day-to-day during specific periods.

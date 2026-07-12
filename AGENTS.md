@@ -53,7 +53,7 @@ Allowed public-safe facts include:
 - ~25 months as primary accountable PM.
 - 240+ hotel properties.
 - 7 payment gateways.
-- 6-8 POS/PMS integrations.
+- 6 POS integrations.
 - 5+ deployment surfaces.
 - ~10 engineers at peak.
 - 2 junior PMs supported day-to-day during specific periods.

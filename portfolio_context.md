@@ -103,7 +103,7 @@ The portfolio must clearly separate real work experience from optional AI/proces
 - ~25 months as primary accountable PM for a complex hospitality SaaS engagement.
 - Coordinated delivery across web, mobile, dashboard, integrations, and regional rollout surfaces.
 - Supported a platform used across 240+ hotel properties.
-- Coordinated delivery involving 7 payment gateways and 6-8 POS/PMS integrations.
+- Coordinated delivery involving 7 payment gateways and 6 POS integrations.
 - Managed delivery across 5+ deployment surfaces.
 - Coordinated up to ~10 engineers at peak.
 - Supported day-to-day enablement for 2 junior PMs during specific periods.
@@ -145,7 +145,7 @@ The portfolio must clearly separate real work experience from optional AI/proces
 
 - Property count correction: previous evidence had a conflicting lower value; correct public wording is `240+ hotel properties`.
 - 300+ tracked deployment items is a defensible floor, not an exact release count.
-- 7 payment gateways and 6-8 POS/PMS integrations are allowed when framed as delivery coordination.
+- 7 payment gateways and 6 POS integrations are allowed when framed as delivery coordination.
 - Re-platforming transitions may be mentioned only as delivery coordination; do not expose sensitive architecture details.
 - AI-assisted code review / delivery automation must stay secondary and VERIFY until scope and artifacts are reviewed.
 - Do not use unsupported SLA, recovery-volume, incident-reduction, financial-impact, or exact business-impact claims without proof.
@@ -167,7 +167,7 @@ The homepage should immediately communicate:
 
 - Target lane: Remote Technical / Delivery Project Manager.
 - One-line value: stabilizes complex software product and platform delivery through structure, release discipline, incident follow-through, documentation, and stakeholder clarity.
-- Proof snapshot: ~25 months primary PM, 240+ hotel properties, 7 payment gateways, 6-8 POS/PMS integrations, 5+ deployment surfaces, ~10 engineers at peak, 2 junior PMs supported, 300+ tracked delivery items.
+- Proof snapshot: ~25 months primary PM, 240+ hotel properties, 7 payment gateways, 6 POS integrations, 5+ deployment surfaces, ~10 engineers at peak, 2 junior PMs supported, 300+ tracked delivery items.
 - Case-study cards: platform stabilization, incident/RCA/payment reliability, delivery process/handover.
 - Ownership boundary: Tarun coordinated delivery and PM operating rhythm; engineers owned code, architecture, infrastructure, deployments, and technical fixes.
 - AI/automation note: secondary process improvement only, not the portfolio identity.

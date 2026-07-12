@@ -69,7 +69,7 @@ Status: real work experience.
 
 Status: real work experience.
 
-- Coordinating around APIs, payment gateways, POS/PMS integrations, release surfaces, monitoring signals, and re-platforming transitions.
+- Coordinating around APIs, payment gateways, 6 POS integrations, release surfaces, monitoring signals, and re-platforming transitions.
 - Translating technical risk into PM-visible status, owner, next action, and stakeholder impact.
 - Keeping architecture and implementation ownership with engineers.
 
