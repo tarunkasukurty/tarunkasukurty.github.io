@@ -5,7 +5,7 @@ export const siteMeta = {
     "Remote Technical / Delivery Project Manager for complex software products and platforms, focused on release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
   email: "tarunkasukurty@gmail.com",
   emailHref: "mailto:tarunkasukurty@gmail.com",
-  resumeHref: "/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf"
+  resumeHref: "/resume/Tarun_Kasukurty_Project_Manager_Resume.pdf"
 };
 
 export const navItems = [

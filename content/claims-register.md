@@ -53,7 +53,7 @@ Claims or details that need evidence or reconciliation before strong public use:
 - AI-assisted code review / delivery automation ownership, scope, and artifacts.
 - Product-side AI feature coordination scope.
 - Re-platforming details that may reveal sensitive architecture.
-- Public resume path: `public/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf` is allowed only as a sanitized public resume, not a raw private resume export.
+- Public resume path: `public/resume/Tarun_Kasukurty_Project_Manager_Resume.pdf` is the approved public resume copy; the protected source remains under `private/`.
 - LinkedIn URL confirmation before site use.
 - GitHub URL, if used.
 - Portfolio URL.
