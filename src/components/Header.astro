@@ -19,16 +19,28 @@ const isActive = (href: string) => {
 };
 ---
 
-<header class="site-header">
+<header class="site-header" data-site-header>
   <div class="container header-inner">
     <a class="brand" href={withBase("/")} aria-label={`${siteMeta.name} home`}>
       <span class="mark">TT</span>
-      <span>
+      <span class="brand-copy">
         <strong>{siteMeta.name}</strong>
         <small>{siteMeta.title}</small>
       </span>
     </a>
-    <nav aria-label="Primary navigation">
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+      aria-label="Open navigation menu"
+      data-menu-toggle
+    >
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="desktop-nav" aria-label="Primary navigation">
       {
         navItems.map((item) => (
           <a class={isActive(item.href) ? "active" : ""} href={withBase(item.href)}>
@@ -38,7 +50,85 @@ const isActive = (href: string) => {
       }
     </nav>
   </div>
+  <nav
+    id="mobile-navigation"
+    class="mobile-nav"
+    aria-label="Mobile navigation"
+    data-mobile-navigation
+    hidden
+  >
+    <div class="container mobile-nav-inner">
+      {
+        navItems.map((item) => (
+          <a class={isActive(item.href) ? "active" : ""} href={withBase(item.href)}>
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </nav>
 </header>
+
+<script>
+  const header = document.querySelector<HTMLElement>("[data-site-header]");
+
+  if (header && header.dataset.menuInitialized !== "true") {
+    header.dataset.menuInitialized = "true";
+
+    const toggle = header.querySelector<HTMLButtonElement>("[data-menu-toggle]");
+    const mobileNavigation = header.querySelector<HTMLElement>("[data-mobile-navigation]");
+    const desktopBreakpoint = window.matchMedia("(min-width: 769px)");
+
+    if (toggle && mobileNavigation) {
+      const setMenuOpen = (open: boolean) => {
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.setAttribute(
+          "aria-label",
+          open ? "Close navigation menu" : "Open navigation menu"
+        );
+        mobileNavigation.hidden = !open;
+        header.classList.toggle("menu-open", open);
+      };
+
+      const handleDocumentClick = (event: MouseEvent) => {
+        const target = event.target;
+
+        if (
+          toggle.getAttribute("aria-expanded") === "true" &&
+          target instanceof Node &&
+          !header.contains(target)
+        ) {
+          setMenuOpen(false);
+        }
+      };
+
+      const handleKeydown = (event: KeyboardEvent) => {
+        if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+          setMenuOpen(false);
+          toggle.focus();
+        }
+      };
+
+      const handleBreakpointChange = (event: MediaQueryListEvent) => {
+        if (event.matches) {
+          setMenuOpen(false);
+        }
+      };
+
+      toggle.addEventListener("click", () => {
+        setMenuOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      mobileNavigation.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setMenuOpen(false));
+      });
+
+      document.addEventListener("click", handleDocumentClick);
+      document.addEventListener("keydown", handleKeydown);
+      desktopBreakpoint.addEventListener("change", handleBreakpointChange);
+    }
+  }
+</script>
 
 <style>
   .site-header {
@@ -89,14 +179,14 @@ const isActive = (href: string) => {
     font-size: 0.78rem;
   }
 
-  nav {
+  .desktop-nav {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
     gap: 6px;
   }
 
-  nav a {
+  .desktop-nav a {
     border-radius: 8px;
     padding: 8px 10px;
     color: var(--muted);
@@ -104,26 +194,97 @@ const isActive = (href: string) => {
     font-weight: 700;
   }
 
-  nav a:hover,
-  nav a.active {
+  .desktop-nav a:hover,
+  .desktop-nav a.active {
     background: rgba(255, 255, 255, 0.06);
     color: var(--text);
   }
 
-  @media (max-width: 760px) {
+  .menu-toggle,
+  .mobile-nav {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
     .header-inner {
-      min-height: auto;
-      align-items: stretch;
-      flex-direction: column;
-      gap: 8px;
-      padding: 10px 0 8px;
+      min-height: 70px;
+      gap: 10px;
     }
 
-    nav {
+    .desktop-nav {
+      display: none;
+    }
+
+    .menu-toggle {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      justify-content: stretch;
-      gap: 2px;
+      flex: 0 0 auto;
+      width: 42px;
+      height: 42px;
+      place-content: center;
+      gap: 4px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0;
+      background: var(--panel);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .menu-toggle:hover,
+    .menu-toggle:focus-visible,
+    .menu-open .menu-toggle {
+      border-color: rgba(102, 208, 164, 0.65);
+      background: #1b2b36;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+    }
+
+    .mobile-nav {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      left: 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: rgba(11, 17, 23, 0.98);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.32);
+      backdrop-filter: blur(14px);
+    }
+
+    .mobile-nav:not([hidden]) {
+      display: block;
+    }
+
+    .mobile-nav-inner {
+      display: grid;
+      gap: 4px;
+      padding-top: 8px;
+      padding-bottom: 12px;
+    }
+
+    .mobile-nav a {
+      display: flex;
+      min-height: 44px;
+      align-items: center;
+      border-radius: 8px;
+      padding: 8px 12px;
+      color: var(--muted);
+      font-size: 0.93rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .mobile-nav a:hover,
+    .mobile-nav a:focus-visible,
+    .mobile-nav a.active {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
     }
 
     .brand {
@@ -131,15 +292,48 @@ const isActive = (href: string) => {
       gap: 10px;
     }
 
+    .brand-copy {
+      min-width: 0;
+    }
+
+    .brand strong {
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
     .mark {
+      flex: 0 0 auto;
       width: 36px;
       height: 36px;
     }
+  }
 
-    nav a {
-      padding: 6px 4px;
-      text-align: center;
-      font-size: 0.84rem;
+  @media (max-width: 360px) {
+    .header-inner {
+      min-height: 68px;
+      gap: 8px;
+    }
+
+    .brand {
+      gap: 8px;
+    }
+
+    .brand strong {
+      font-size: 0.86rem;
+    }
+
+    .brand small {
+      display: none;
+    }
+
+    .mark {
+      width: 34px;
+      height: 34px;
+    }
+
+    .menu-toggle {
+      width: 40px;
+      height: 40px;
     }
   }
 </style>
