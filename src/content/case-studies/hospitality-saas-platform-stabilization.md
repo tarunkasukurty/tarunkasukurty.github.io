@@ -1,6 +1,6 @@
 ---
 title: "Hospitality SaaS Platform Stabilization"
-eyebrow: "Flagship case study"
+eyebrow: "Flagship engagement"
 summary: "Coordinated delivery and stabilization for a complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, POS/PMS integrations, and regional rollout surfaces."
 intro: "This case study shows real delivery coordination in a high-pressure SaaS environment: turning scattered work, rollout risk, incident follow-up, and stakeholder pressure into a clearer PM operating rhythm while engineers owned technical implementation."
 order: 1
@@ -11,7 +11,7 @@ proofPoints:
   - "7 payment gateways coordinated"
   - "6-8 POS/PMS integrations coordinated"
   - "5+ deployment surfaces"
-  - "300+ tracked deployment items as a defensible floor"
+  - "300+ deployment items tracked"
 context:
   - "The platform supported guest ordering, service requests, bookings, chat/live-chat, staff operations, payments, and POS/PMS integrations for hotel properties across multiple regions."
   - "The work happened inside a delivery agency model, with client stakeholders, an engineering team, a QA team, and regional rollout surfaces."
@@ -43,20 +43,20 @@ actions:
   - "Sequenced re-platforming and rollout follow-up as PM coordination work while engineers owned technical implementation details."
   - "Tracked incident, hotfix, RCA, and permanent-fix follow-through."
   - "Built documentation and handover material so delivery did not depend on repeated verbal context."
+  - "Used affected surface, operational risk, readiness, and owner clarity to separate immediate mitigation from permanent-fix follow-through."
 process:
   - "Capture delivery work in a structured tracker with owner, priority, status, and next action."
   - "Coordinate work through QA/staging gates before production release."
   - "Coordinate deployment surfaces separately while keeping stakeholder visibility intact."
   - "Follow urgent issues with RCA or permanent-fix tracking when risk repeated."
 outcomes:
-  - "Improved release discipline."
-  - "Improved stakeholder clarity."
-  - "Improved delivery visibility."
-  - "Improved handover and junior PM enablement."
-  - "Created clearer visibility and follow-through around recurring incident patterns, stated qualitatively only."
+  - "Maintained explicit QA and staging gates before release."
+  - "Kept owner, status, risk, and next-action visibility across 5+ release surfaces."
+  - "Tracked recurring incidents through hotfix, RCA, and permanent-fix follow-through."
+  - "Maintained documentation and handover routines while supporting two junior PMs during specific periods."
 shows:
-  - "Can bring order to complex SaaS delivery."
-  - "Can coordinate client-facing technical work without claiming engineering ownership."
+  - "Can bring order to complex product and platform delivery."
+  - "Can coordinate technical delivery across engineering, QA, business, and customer-facing stakeholders."
   - "Can manage release and incident pressure calmly."
   - "Can build documentation and operating rhythm for distributed delivery."
 artifacts:
@@ -66,5 +66,5 @@ artifacts:
   - label: "Incident/RCA coordination flow"
     href: "/artifacts/incident-rca-flow.html"
     description: "Recreated flow for intake, triage, QA, release, and RCA follow-through."
-safetyNote: "Sanitized summary of delivery coordination, release governance, incident follow-through, documentation, and stakeholder communication. Technical implementation stayed with engineers."
+safetyNote: "I owned delivery coordination, release governance, incident follow-through, documentation, and stakeholder communication. Engineers owned code, architecture, infrastructure, deployment mechanics, and technical fixes."
 ---

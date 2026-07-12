@@ -1,0 +1,230 @@
+---
+const stages = [
+  { number: "01", title: "Intake", description: "Scope, bugs, incidents", tone: "green" },
+  { number: "02", title: "Sequencing", description: "Owner, status, next action", tone: "blue" },
+  {
+    number: "03",
+    title: "Release readiness",
+    description: "Staging and rollout visibility",
+    tone: "blue"
+  },
+  {
+    number: "04",
+    title: "Incident follow-through",
+    description: "Hotfix, RCA, permanent fix",
+    tone: "green"
+  },
+  {
+    number: "05",
+    title: "Documentation",
+    description: "Handover and operating rhythm",
+    tone: "gold"
+  },
+  {
+    number: "06",
+    title: "Stakeholder clarity",
+    description: "Impact, risk, owner, timing",
+    tone: "gold"
+  }
+] as const;
+---
+
+<div class="delivery-system">
+  <div class="delivery-system__heading">
+    <strong>Delivery operating system</strong>
+    <span>PM workflow: structure, visibility, review gates, and follow-through</span>
+  </div>
+
+  <div class="delivery-system__flow">
+    <svg
+      class="delivery-system__connectors"
+      viewBox="0 0 100 100"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <marker
+          id="delivery-flow-arrow"
+          markerWidth="4"
+          markerHeight="4"
+          refX="3.4"
+          refY="2"
+          orient="auto"
+          markerUnits="strokeWidth"
+        >
+          <path d="M0 0L4 2L0 4Z"></path>
+        </marker>
+      </defs>
+      <g marker-end="url(#delivery-flow-arrow)">
+        <path d="M47 14H53"></path>
+        <path d="M76.5 28V32H23.5V36"></path>
+        <path d="M47 50H53"></path>
+        <path d="M76.5 64V68H23.5V72"></path>
+        <path d="M47 86H53"></path>
+      </g>
+    </svg>
+
+    <ol class="delivery-system__stages">
+      {
+        stages.map((stage) => (
+          <li class={"delivery-stage delivery-stage--" + stage.tone}>
+            <span class="delivery-stage__label">
+              {stage.number} / {stage.title}
+            </span>
+            <strong>{stage.description}</strong>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</div>
+
+<style>
+  .delivery-system {
+    display: grid;
+    gap: 22px;
+    padding: clamp(22px, 4vw, 34px);
+  }
+
+  .delivery-system__heading {
+    display: grid;
+    gap: 2px;
+  }
+
+  .delivery-system__heading strong {
+    color: var(--text);
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    line-height: 1.2;
+  }
+
+  .delivery-system__heading span {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+
+  .delivery-system__flow {
+    position: relative;
+  }
+
+  .delivery-system__connectors {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .delivery-system__connectors path {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 0.58;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    opacity: 0.62;
+  }
+
+  .delivery-system__connectors marker path {
+    fill: var(--accent);
+    stroke: none;
+    opacity: 0.82;
+  }
+
+  .delivery-system__stages {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, 108px);
+    gap: 18px 34px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .delivery-stage {
+    --stage-accent: var(--accent);
+
+    display: grid;
+    min-width: 0;
+    min-height: 108px;
+    align-content: center;
+    gap: 7px;
+    border: 1px solid color-mix(in srgb, var(--stage-accent) 52%, transparent);
+    border-radius: 8px;
+    padding: 14px 15px;
+    background: rgba(21, 31, 41, 0.96);
+  }
+
+  .delivery-stage--blue {
+    --stage-accent: var(--accent-2);
+  }
+
+  .delivery-stage--gold {
+    --stage-accent: var(--warning);
+  }
+
+  .delivery-stage__label {
+    min-width: 0;
+    color: var(--stage-accent);
+    font-size: 0.7rem;
+    font-weight: 800;
+    line-height: 1.25;
+    white-space: normal;
+  }
+
+  .delivery-stage strong {
+    min-width: 0;
+    color: var(--text);
+    font-size: clamp(0.82rem, 1.35vw, 0.96rem);
+    line-height: 1.28;
+    text-wrap: balance;
+    white-space: normal;
+  }
+
+  @media (max-width: 1080px) {
+    .delivery-system {
+      padding: 22px;
+    }
+
+    .delivery-system__stages {
+      grid-template-rows: repeat(3, 116px);
+      gap: 18px 28px;
+    }
+
+    .delivery-stage {
+      min-height: 116px;
+      padding: 13px;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .delivery-system {
+      gap: 18px;
+      padding: 20px;
+    }
+
+    .delivery-system__connectors {
+      display: none;
+    }
+
+    .delivery-system__stages {
+      grid-template-columns: 1fr;
+      grid-template-rows: none;
+      gap: 12px;
+    }
+
+    .delivery-stage {
+      min-height: 82px;
+      padding: 13px 14px;
+    }
+
+    .delivery-stage strong {
+      font-size: 0.92rem;
+    }
+  }
+</style>

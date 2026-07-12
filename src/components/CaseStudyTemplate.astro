@@ -33,7 +33,6 @@ const sections = [
   ["Context", study.data.context],
   ["Problem", study.data.problem],
   ["PM role", study.data.myRole],
-  ["Engineering ownership boundary", study.data.engineersOwned],
   ["Constraints", study.data.constraints],
   ["Actions taken", study.data.actions],
   ["Delivery system / process", study.data.process],
@@ -106,8 +105,8 @@ const sections = [
         }
       </div>
       <aside class="panel pad sticky-note">
-        <p class="eyebrow">Role boundary</p>
-        <h3>What this case study includes</h3>
+        <p class="eyebrow">Delivery ownership</p>
+        <h3>PM and engineering roles</h3>
         <p>{study.data.safetyNote}</p>
         {
           study.data.artifacts.length > 0 && (

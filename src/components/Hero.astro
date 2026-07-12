@@ -1,18 +1,32 @@
 ---
 import { homepage, proofCards, roleFit, siteMeta } from "@data/site";
 import { withBase } from "@lib/paths";
+import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
 ---
 
 <section class="hero section">
   <div class="container hero-grid">
-    <div class="stack">
+    <div class="hero-copy stack">
       <p class="eyebrow">Remote Technical / Delivery PM</p>
       <h1>{homepage.heroHeadline}</h1>
       <p class="lead">{homepage.subheadline}</p>
       <div class="button-row">
         <a class="button primary" href={withBase("/case-studies/")}>View case studies</a>
-        <a class="button" href={withBase(siteMeta.resumeHref)}>Download resume</a>
+        <a class="button" href={withBase(siteMeta.resumeHref)} download>Download resume</a>
       </div>
+    </div>
+    <figure class="hero-portrait">
+      <img
+        src={withBase("/images/tarun-kasukurty-profile.jpg")}
+        alt="Tarun Trilochan Kasukurty, Technical and Delivery Project Manager"
+        width="720"
+        height="900"
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      />
+    </figure>
+    <div class="hero-support stack">
       <div class="meta-row">
         {roleFit.map((role) => <span class="pill">{role}</span>)}
       </div>
@@ -27,32 +41,68 @@ import { withBase } from "@lib/paths";
         }
       </div>
     </div>
+  </div>
+  <div class="container hero-system">
     <aside class="panel visual-card" aria-label="Delivery operating system overview">
-      <img src={withBase("/assets/delivery-system-map.svg")} alt="Delivery operating system map from intake to RCA follow-through" />
+      <DeliveryOperatingSystem />
     </aside>
   </div>
 </section>
 
 <style>
   .hero {
-    padding-top: 64px;
+    padding-top: 54px;
   }
 
   .hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
-    gap: 30px;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+    gap: 20px 48px;
     align-items: center;
   }
 
-  .visual-card {
-    overflow: hidden;
-    background: linear-gradient(145deg, rgba(102, 208, 164, 0.1), rgba(126, 182, 255, 0.08));
+  .hero-copy,
+  .hero-support {
+    grid-column: 1;
   }
 
-  .visual-card img {
+  .hero-portrait {
+    position: relative;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: min(100%, 390px);
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid rgba(126, 182, 255, 0.28);
+    border-radius: 8px;
+    background: var(--panel);
+    box-shadow:
+      0 28px 80px rgba(0, 0, 0, 0.34),
+      0 0 56px rgba(102, 208, 164, 0.1);
+    isolation: isolate;
+  }
+
+  .hero-portrait::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 68%, rgba(7, 13, 22, 0.3));
+    content: "";
+    pointer-events: none;
+  }
+
+  .hero-portrait img {
     width: 100%;
     height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+  }
+
+  .hero-system {
+    margin-top: 36px;
+  }
+
+  .visual-card {
+    background: linear-gradient(145deg, rgba(102, 208, 164, 0.1), rgba(126, 182, 255, 0.08));
   }
 
   .hero-proof {
@@ -79,17 +129,63 @@ import { withBase } from "@lib/paths";
     line-height: 1;
   }
 
-  @media (max-width: 920px) {
+  @media (max-width: 1040px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+      gap: 20px 30px;
+    }
+
+    .hero-portrait {
+      width: min(100%, 320px);
+    }
+  }
+
+  @media (max-width: 860px) {
     .hero {
-      padding-top: 52px;
+      padding-top: 42px;
     }
 
     .hero-grid {
       grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .hero-copy,
+    .hero-portrait,
+    .hero-support {
+      grid-column: 1;
+      grid-row: auto;
+    }
+
+    .hero-portrait {
+      width: min(100%, 360px);
+      margin: 0;
+    }
+
+    .hero-system {
+      margin-top: 28px;
     }
   }
 
   @media (max-width: 620px) {
+    .hero {
+      padding-top: 34px;
+    }
+
+    .hero-portrait {
+      width: min(72vw, 280px);
+    }
+
+    .hero-portrait img {
+      height: 250px;
+      aspect-ratio: auto;
+      object-position: center 28%;
+    }
+
+    .hero-support {
+      gap: 14px;
+    }
+
     .hero-proof {
       grid-template-columns: 1fr;
     }

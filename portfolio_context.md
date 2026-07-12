@@ -10,7 +10,7 @@ Remote Technical / Delivery Project Manager
 
 ## Core Positioning
 
-I help software teams deliver and stabilize complex client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
+I help teams deliver and stabilize complex software products and platforms by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
 
 ## Current Role
 
@@ -25,8 +25,8 @@ Project Manager / Product Owner at a delivery agency. Public copy must sanitize 
 - Remote Project Manager
 - Technical Project Manager
 - Delivery Project Manager
-- SaaS Implementation Project Manager
-- Client Delivery Project Manager
+- Product Operations PM
+- Implementation Project Manager
 - Release / Delivery Coordinator
 - Product Operations PM when delivery/process-heavy
 
@@ -48,11 +48,11 @@ Project Manager / Product Owner at a delivery agency. Public copy must sanitize 
 
 ## Primary Audience
 
-Recruiters and hiring managers screening for remote Technical PM, Delivery PM, SaaS implementation, client delivery, release coordination, and process-heavy product operations roles.
+Recruiters and hiring managers at product companies, service organizations, and implementation teams screening for remote Technical PM, Delivery PM, release coordination, implementation, and process-heavy product operations roles.
 
 ## Portfolio Objective
 
-Build a clean, calm, recruiter-friendly portfolio for remote Technical / Delivery PM job applications. The portfolio should prove delivery maturity, project stabilization, stakeholder clarity, incident follow-through, documentation, release discipline, and process ownership.
+Build a clean, calm, recruiter-friendly portfolio for remote Technical / Delivery PM job applications across software product, platform, service, and implementation organizations. The portfolio should show delivery maturity, project stabilization, stakeholder clarity, incident follow-through, documentation, release discipline, and process ownership.
 
 This is not a flashy product portfolio. This is not an AI-primary portfolio. This is not a founder/product-strategy website.
 
@@ -114,7 +114,7 @@ The portfolio must clearly separate real work experience from optional AI/proces
 ## Must Say
 
 - I am a Remote Technical / Delivery Project Manager.
-- I bring structure to complex SaaS delivery environments.
+- I bring structure to complex software product and platform delivery environments.
 - I coordinate delivery across engineers, QA, client stakeholders, release surfaces, incidents, documentation, and handover.
 - My strongest proof is real SaaS delivery and stabilization work.
 - I owned delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, and PM operating rhythm.
@@ -166,7 +166,7 @@ The portfolio must clearly separate real work experience from optional AI/proces
 The homepage should immediately communicate:
 
 - Target lane: Remote Technical / Delivery Project Manager.
-- One-line value: stabilizes complex client-facing SaaS delivery through structure, release discipline, incident follow-through, documentation, and stakeholder clarity.
+- One-line value: stabilizes complex software product and platform delivery through structure, release discipline, incident follow-through, documentation, and stakeholder clarity.
 - Proof snapshot: ~25 months primary PM, 240+ hotel properties, 7 payment gateways, 6-8 POS/PMS integrations, 5+ deployment surfaces, ~10 engineers at peak, 2 junior PMs supported, 300+ tracked delivery items.
 - Case-study cards: platform stabilization, incident/RCA/payment reliability, delivery process/handover.
 - Ownership boundary: Tarun coordinated delivery and PM operating rhythm; engineers owned code, architecture, infrastructure, deployments, and technical fixes.

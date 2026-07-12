@@ -12,11 +12,11 @@ All website and content work must support remote Technical / Delivery Project Ma
 
 The portfolio must position Tarun Trilochan Kasukurty as a:
 
-> Remote Technical / Delivery Project Manager who helps software teams deliver and stabilize complex client-facing SaaS projects through structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
+> Remote Technical / Delivery Project Manager who helps teams deliver and stabilize complex software products and platforms through structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through.
 
 ## Hard Rules
 
-- The hospitality SaaS stabilization case is the flagship real-work proof asset.
+- The hospitality SaaS stabilization case is the flagship real-work proof asset, while generic site positioning must remain transferable to product, platform, service, and implementation environments.
 - AI is secondary process improvement only; it must not become the main identity.
 - Public copy must sanitize private names, real client/company names, individual engineer/stakeholder identifiers, internal work-item identifiers, internal links, credentials, and sensitive architecture details.
 - Do not expose raw confidential evidence.
@@ -81,7 +81,7 @@ If mentioning AI-assisted code review, delivery automation, or future demos:
 
 ## Design Expectations
 
-- First screen must clearly show the target lane: Remote Technical / Delivery Project Manager.
+- First screen must clearly show the target lane: Remote Technical / Delivery Project Manager for complex software products and platforms.
 - Use a clean, calm, recruiter-friendly, proof-first direction.
 - Make case studies scannable with context, problem, role, constraints, actions, process, outcomes, proof points, and ownership boundaries.
 - Mobile layout must be readable and must not overlap.

@@ -1,0 +1,211 @@
+<div class="aurora-reading-lens" data-aurora-reading-lens aria-hidden="true">
+  <span class="aurora-reading-lens__halo"></span>
+</div>
+
+<script>
+  const lens = document.querySelector<HTMLElement>("[data-aurora-reading-lens]");
+
+  if (lens && lens.dataset.initialized !== "true") {
+    lens.dataset.initialized = "true";
+
+    const halo = lens.querySelector<HTMLElement>(".aurora-reading-lens__halo");
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const increasedContrast = window.matchMedia("(prefers-contrast: more)");
+    const forcedColors = window.matchMedia("(forced-colors: active)");
+    const wideViewport = window.matchMedia("(min-width: 769px)");
+    const preferences = [finePointer, reducedMotion, increasedContrast, forcedColors, wideViewport];
+
+    let enabled = false;
+    let frame = 0;
+    let hasPosition = false;
+    let isInteractive = false;
+    let targetX = 0;
+    let targetY = 0;
+    let haloX = 0;
+    let haloY = 0;
+
+    const canEnable = () =>
+      finePointer.matches &&
+      wideViewport.matches &&
+      !reducedMotion.matches &&
+      !increasedContrast.matches &&
+      !forcedColors.matches;
+
+    const hideLens = () => {
+      if (frame) {
+        window.cancelAnimationFrame(frame);
+        frame = 0;
+      }
+
+      hasPosition = false;
+      lens.classList.remove("is-active", "is-interactive");
+      halo?.style.setProperty("opacity", "0");
+    };
+
+    const render = () => {
+      frame = 0;
+
+      if (!enabled || document.hidden || !hasPosition || !halo) {
+        return;
+      }
+
+      haloX += (targetX - haloX) * 0.38;
+      haloY += (targetY - haloY) * 0.38;
+
+      const haloScale = isInteractive ? 1.04 : 0.9;
+
+      halo.style.transform = `translate3d(${haloX}px, ${haloY}px, 0) translate(-50%, -50%) scale(${haloScale})`;
+
+      halo.style.opacity = isInteractive ? "0.92" : "0.72";
+
+      const distance =
+        Math.abs(targetX - haloX) +
+        Math.abs(targetY - haloY);
+
+      if (distance > 0.15) {
+        frame = window.requestAnimationFrame(render);
+      }
+    };
+
+    const scheduleRender = () => {
+      if (!frame) {
+        frame = window.requestAnimationFrame(render);
+      }
+    };
+
+    const handlePointerMove = (event: PointerEvent) => {
+      if (!enabled || document.hidden || event.pointerType === "touch") {
+        return;
+      }
+
+      targetX = event.clientX;
+      targetY = event.clientY;
+
+      if (!hasPosition) {
+        haloX = targetX;
+        haloY = targetY;
+        hasPosition = true;
+      }
+
+      const eventTarget = event.target instanceof Element ? event.target : null;
+      const interactiveTarget = eventTarget?.closest(
+        "a, button, input, select, textarea, summary, [role='button']"
+      );
+
+      isInteractive = Boolean(interactiveTarget);
+      lens.classList.toggle("is-interactive", isInteractive);
+      lens.classList.add("is-active");
+      scheduleRender();
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        hideLens();
+      }
+    };
+
+    const enable = () => {
+      if (enabled) {
+        return;
+      }
+
+      enabled = true;
+      lens.dataset.enabled = "true";
+      window.addEventListener("pointermove", handlePointerMove, { passive: true });
+      window.addEventListener("blur", hideLens);
+      document.documentElement.addEventListener("pointerleave", hideLens);
+      document.addEventListener("visibilitychange", handleVisibilityChange);
+    };
+
+    const disable = () => {
+      if (!enabled) {
+        return;
+      }
+
+      enabled = false;
+      delete lens.dataset.enabled;
+      hideLens();
+      window.removeEventListener("pointermove", handlePointerMove);
+      window.removeEventListener("blur", hideLens);
+      document.documentElement.removeEventListener("pointerleave", hideLens);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
+
+    const syncPreferences = () => {
+      if (canEnable()) {
+        enable();
+      } else {
+        disable();
+      }
+    };
+
+    const cleanup = () => {
+      disable();
+      preferences.forEach((preference) => preference.removeEventListener("change", syncPreferences));
+      window.removeEventListener("pagehide", handlePageHide);
+      window.removeEventListener("pageshow", handlePageShow);
+    };
+
+    const handlePageHide = (event: PageTransitionEvent) => {
+      if (event.persisted) {
+        disable();
+      } else {
+        cleanup();
+      }
+    };
+
+    const handlePageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) {
+        syncPreferences();
+      }
+    };
+
+    preferences.forEach((preference) => preference.addEventListener("change", syncPreferences));
+    window.addEventListener("pagehide", handlePageHide);
+    window.addEventListener("pageshow", handlePageShow);
+    syncPreferences();
+  }
+</script>
+
+<style>
+  .aurora-reading-lens {
+    position: fixed;
+    z-index: 20;
+    top: 0;
+    left: 0;
+    display: none;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+
+  .aurora-reading-lens span {
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    opacity: 0;
+  }
+
+  .aurora-reading-lens__halo {
+    width: 52px;
+    height: 52px;
+    background:
+      radial-gradient(circle at 47% 45%, rgba(225, 250, 255, 0.48) 0%, rgba(126, 230, 255, 0.38) 12%, rgba(102, 208, 164, 0.3) 28%, rgba(180, 156, 255, 0.19) 46%, rgba(126, 182, 255, 0.08) 62%, transparent 76%);
+    filter: blur(0.8px);
+    will-change: transform, opacity;
+  }
+
+  @media (hover: hover) and (pointer: fine) and (min-width: 769px) {
+    .aurora-reading-lens[data-enabled="true"] {
+      display: block;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce), (prefers-contrast: more), (forced-colors: active) {
+    .aurora-reading-lens {
+      display: none !important;
+    }
+  }
+</style>

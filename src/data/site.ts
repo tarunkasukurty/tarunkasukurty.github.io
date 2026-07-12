@@ -2,7 +2,7 @@ export const siteMeta = {
   name: "Tarun Trilochan Kasukurty",
   title: "Remote Technical / Delivery PM",
   description:
-    "Portfolio for a Remote Technical / Delivery Project Manager focused on complex SaaS delivery, release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
+    "Remote Technical / Delivery Project Manager for complex software products and platforms, focused on release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
   email: "tarunkasukurty@gmail.com",
   emailHref: "mailto:tarunkasukurty@gmail.com",
   resumeHref: "/resume/Tarun_Kasukurty_Remote_Technical_Delivery_PM_Resume.pdf"
@@ -18,13 +18,13 @@ export const navItems = [
 export const proofCards = [
   {
     value: "~25 months",
-    label: "Primary PM on one SaaS engagement",
-    detail: "Coordinated a complex hospitality SaaS engagement through delivery, rollout, and stabilization."
+    label: "Primary PM on one platform engagement",
+    detail: "Coordinated an integration-heavy hospitality platform through delivery, rollout, and stabilization."
   },
   {
     value: "240+",
     label: "Hotel properties supported",
-    detail: "Supported delivery scale across a global hotel platform."
+    detail: "Supported delivery scale across hotel properties in multiple regions."
   },
   {
     value: "5+ surfaces",
@@ -38,7 +38,7 @@ export const operatingProof = [
   "6-8 POS/PMS integrations coordinated",
   "~10 engineers at peak",
   "2 junior PMs supported during specific periods",
-  "300+ tracked deployment items as a defensible floor"
+  "300+ deployment items tracked"
 ];
 
 export const ownership = {
@@ -49,16 +49,16 @@ export const ownership = {
 };
 
 export const homepage = {
-  heroHeadline: "Remote Technical / Delivery PM for complex SaaS projects",
+  heroHeadline: "Remote Technical / Delivery PM for complex software products and platforms",
   subheadline:
-    "I help software teams deliver and stabilize client-facing SaaS projects by bringing structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through."
+    "I bring structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through to complex cross-functional delivery."
 };
 
 export const roleFit = [
   "Remote Project Manager",
   "Technical Project Manager",
   "Delivery Project Manager",
-  "SaaS Implementation PM",
-  "Client Delivery PM",
+  "Product Operations PM",
+  "Implementation Project Manager",
   "Release / Delivery Coordinator"
 ];

@@ -1,6 +1,7 @@
 ---
 import Header from "@components/Header.astro";
 import Footer from "@components/Footer.astro";
+import AuroraReadingLens from "@components/AuroraReadingLens.astro";
 import { siteMeta } from "@data/site";
 import "../styles/global.css";
 
@@ -26,6 +27,7 @@ const fullTitle = title === siteMeta.title ? `${siteMeta.name} | ${title}` : `${
     <title>{fullTitle}</title>
   </head>
   <body>
+    <AuroraReadingLens />
     <Header currentPath={Astro.url.pathname} />
     <main>
       <slot />

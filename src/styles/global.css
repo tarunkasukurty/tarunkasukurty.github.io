@@ -22,25 +22,47 @@
 }
 
 html {
-  background: var(--bg);
+  background: #060b12;
   scroll-behavior: smooth;
 }
 
 body {
+  position: relative;
   margin: 0;
   min-width: 320px;
   color: var(--text);
   background:
-    linear-gradient(180deg, rgba(102, 208, 164, 0.08), transparent 28rem),
-    radial-gradient(circle at top right, rgba(126, 182, 255, 0.11), transparent 24rem),
+    radial-gradient(circle at 82% 10%, rgba(126, 182, 255, 0.12), transparent 28rem),
+    radial-gradient(circle at 12% 24%, rgba(102, 208, 164, 0.08), transparent 25rem),
+    radial-gradient(circle at 70% 72%, rgba(128, 102, 190, 0.06), transparent 34rem),
+    linear-gradient(180deg, rgba(8, 18, 29, 0.98), rgba(6, 11, 18, 0.98) 55%, #070c13),
     var(--bg);
   font-size: 16px;
   line-height: 1.6;
 }
 
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(214, 234, 246, 0.22) 0 0.6px, transparent 0.9px),
+    radial-gradient(circle, rgba(126, 208, 190, 0.14) 0 0.5px, transparent 0.8px);
+  background-position: 0 0, 37px 61px;
+  background-size: 118px 118px, 173px 173px;
+  content: "";
+  opacity: 0.22;
+  pointer-events: none;
+}
+
 a {
   color: inherit;
   text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
 }
 
 img,
@@ -266,5 +288,18 @@ p {
 
   .button {
     width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
