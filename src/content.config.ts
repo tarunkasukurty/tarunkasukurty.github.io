@@ -7,7 +7,6 @@ const caseStudies = defineCollection({
   type: "content",
   schema: z.object({
     title: z.string(),
-    eyebrow: z.string(),
     summary: z.string(),
     intro: z.string(),
     order: z.number(),

@@ -32,7 +32,7 @@ const stages = [
 <div class="delivery-system">
   <div class="delivery-system__heading">
     <strong>Delivery operating system</strong>
-    <span>PM workflow: structure, visibility, review gates, and follow-through</span>
+    <span>My workflow: structure, visibility, review gates, and follow-through</span>
   </div>
 
   <div class="delivery-system__flow">
@@ -70,7 +70,7 @@ const stages = [
         stages.map((stage) => (
           <li class={"delivery-stage delivery-stage--" + stage.tone}>
             <span class="delivery-stage__label">
-              {stage.number} / {stage.title}
+              {stage.number} → {stage.title}
             </span>
             <strong>{stage.description}</strong>
           </li>

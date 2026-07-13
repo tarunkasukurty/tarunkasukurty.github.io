@@ -19,7 +19,6 @@ const studies = (await getCollection("case-studies"))
   <section class="section compact">
     <div class="container stack">
       <div class="section-heading">
-        <p class="eyebrow">Proof snapshot</p>
         <h2>Delivery at platform scale</h2>
         <p>
           Delivery coordination across hotel properties, payment flows, integrations, releases,
@@ -36,11 +35,10 @@ const studies = (await getCollection("case-studies"))
   <section class="section">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">Selected case studies</p>
-        <h2>One flagship engagement, two focused deep dives</h2>
+        <h2>Three case studies, three delivery lenses</h2>
         <p>
-          Start with the platform stabilization story, then inspect the incident/RCA and delivery
-          process deep dives for a closer view of execution.
+          Start with platform stabilization, then inspect incident/RCA coordination and delivery
+          process and handover for a closer view of execution.
         </p>
       </div>
       <div class="grid three">
@@ -48,7 +46,6 @@ const studies = (await getCollection("case-studies"))
           studies.map((study) => (
             <CaseStudyCard
               title={study.data.title}
-              eyebrow={study.data.eyebrow}
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}

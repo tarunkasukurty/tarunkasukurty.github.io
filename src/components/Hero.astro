@@ -7,7 +7,6 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
 <section class="hero section">
   <div class="container hero-grid">
     <div class="hero-copy stack">
-      <p class="eyebrow">Remote Technical / Delivery PM</p>
       <h1>{homepage.heroHeadline}</h1>
       <p class="lead">{homepage.subheadline}</p>
       <div class="button-row">
@@ -16,15 +15,24 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
       </div>
     </div>
     <figure class="hero-portrait">
-      <img
-        src={withBase("/images/tarun-kasukurty-profile.jpg")}
-        alt="Tarun Trilochan Kasukurty, Technical and Delivery Project Manager"
-        width="720"
-        height="900"
-        loading="eager"
-        decoding="async"
-        fetchpriority="high"
-      />
+      <div class="hero-portrait-media">
+        <img
+          src={withBase("/images/tarun-kasukurty-profile.jpg")}
+          alt="Tarun Trilochan Kasukurty, Technical and Delivery Project Manager"
+          width="720"
+          height="900"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+      <figcaption>
+        <span class="portrait-accent" aria-hidden="true"></span>
+        <span class="portrait-label-copy">
+          <strong>Hi, I’m Tarun</strong>
+          <small>I turn complexity into momentum.</small>
+        </span>
+      </figcaption>
     </figure>
     <div class="hero-support stack">
       <div class="meta-row">
@@ -82,7 +90,11 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
     isolation: isolate;
   }
 
-  .hero-portrait::after {
+  .hero-portrait-media {
+    position: relative;
+  }
+
+  .hero-portrait-media::after {
     position: absolute;
     inset: 0;
     background: linear-gradient(180deg, transparent 68%, rgba(7, 13, 22, 0.3));
@@ -95,6 +107,69 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
     height: auto;
     aspect-ratio: 4 / 5;
     object-fit: cover;
+  }
+
+  .hero-portrait figcaption {
+    position: absolute;
+    z-index: 2;
+    bottom: 16px;
+    left: 16px;
+    display: grid;
+    width: min(220px, calc(100% - 32px));
+    grid-template-columns: 8px minmax(0, auto);
+    gap: 3px 9px;
+    align-items: center;
+    border: 1px solid rgba(214, 224, 231, 0.22);
+    border-radius: 8px;
+    padding: 12px 14px;
+    background: rgba(7, 13, 22, 0.82);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    color: var(--text);
+    isolation: isolate;
+  }
+
+  .hero-portrait figcaption::after {
+    position: absolute;
+    z-index: -1;
+    bottom: -5px;
+    left: 22px;
+    width: 10px;
+    height: 10px;
+    border-right: 1px solid rgba(214, 224, 231, 0.22);
+    border-bottom: 1px solid rgba(214, 224, 231, 0.22);
+    background: rgba(7, 13, 22, 0.82);
+    content: "";
+    transform: rotate(45deg);
+  }
+
+  .portrait-accent {
+    width: 8px;
+    height: 8px;
+    grid-row: 1 / span 2;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px rgba(102, 208, 164, 0.14);
+  }
+
+  .portrait-label-copy,
+  .portrait-label-copy strong,
+  .portrait-label-copy small {
+    display: block;
+  }
+
+  .portrait-label-copy strong {
+    color: var(--text);
+    font-size: 0.9rem;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .portrait-label-copy small {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 0.68rem;
+    line-height: 1.2;
   }
 
   .hero-system {
@@ -140,6 +215,35 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
     }
   }
 
+  @media (max-width: 900px) {
+    .hero-portrait figcaption {
+      bottom: 16px;
+      left: 16px;
+      width: fit-content;
+      max-width: min(190px, calc(100% - 32px));
+      grid-template-columns: 8px minmax(0, auto);
+      gap: 3px 8px;
+      border-radius: 7px;
+      padding: 10px 12px;
+    }
+
+    .hero-portrait figcaption::after {
+      bottom: -3px;
+      left: 18px;
+      width: 7px;
+      height: 7px;
+    }
+
+    .portrait-label-copy strong {
+      font-size: 0.875rem;
+    }
+
+    .portrait-label-copy small {
+      font-size: 0.7rem;
+      line-height: 1.25;
+    }
+  }
+
   @media (max-width: 860px) {
     .hero {
       padding-top: 42px;
@@ -164,6 +268,41 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
 
     .hero-system {
       margin-top: 28px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero-portrait figcaption {
+      bottom: 12px;
+      left: 12px;
+      width: fit-content;
+      max-width: min(160px, calc(100% - 24px));
+      grid-template-columns: 7px minmax(0, auto);
+      gap: 3px 7px;
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+
+    .hero-portrait figcaption::after {
+      bottom: -2px;
+      left: 16px;
+      width: 6px;
+      height: 6px;
+    }
+
+    .portrait-accent {
+      width: 7px;
+      height: 7px;
+    }
+
+    .portrait-label-copy strong {
+      font-size: 0.8125rem;
+      line-height: 1.15;
+    }
+
+    .portrait-label-copy small {
+      font-size: 0.625rem;
+      line-height: 1.25;
     }
   }
 

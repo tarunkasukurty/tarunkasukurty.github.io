@@ -1,6 +1,5 @@
 ---
 title: "Incident / RCA / Payment Reliability Coordination"
-eyebrow: "Engagement deep dive"
 summary: "Shows how production-pressure coordination, payment reliability follow-through, stakeholder clarity, and RCA discipline were handled across sensitive product flows."
 intro: "This focused case study highlights PM follow-through around sensitive payment and order flows: clarifying affected surface, stakeholder impact, priority, owner, status, and RCA next steps while engineering handled debugging and remediation."
 order: 2

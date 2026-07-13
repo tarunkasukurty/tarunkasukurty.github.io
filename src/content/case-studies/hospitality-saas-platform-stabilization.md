@@ -1,6 +1,5 @@
 ---
 title: "Hospitality SaaS Platform Stabilization"
-eyebrow: "Flagship engagement"
 summary: "Coordinated delivery and stabilization for a complex multi-tenant hospitality SaaS platform spanning guest-facing web/PWA, mobile/staff workflows, dashboard surfaces, payment gateways, 6 POS integrations, and regional rollout surfaces."
 intro: "This case study shows real delivery coordination in a high-pressure SaaS environment: turning scattered work, rollout risk, incident follow-up, and stakeholder pressure into a clearer PM operating rhythm while engineers owned technical implementation."
 order: 1

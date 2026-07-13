@@ -5,7 +5,6 @@ interface Props {
   study: {
     data: {
       title: string;
-      eyebrow: string;
       summary: string;
       intro: string;
       proofPoints: string[];
@@ -44,7 +43,6 @@ const sections = [
 <article class="case-study">
   <section class="section compact">
     <div class="container stack">
-      <p class="eyebrow">{study.data.eyebrow}</p>
       <h1>{study.data.title}</h1>
       <p class="lead">{study.data.summary}</p>
       <div class="meta-row">

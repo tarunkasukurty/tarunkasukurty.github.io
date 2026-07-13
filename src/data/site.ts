@@ -49,7 +49,7 @@ export const ownership = {
 };
 
 export const homepage = {
-  heroHeadline: "Remote Technical / Delivery PM for complex software products and platforms",
+  heroHeadline: "Technical Delivery PM for complex software products and platforms",
   subheadline:
     "I bring structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through to complex cross-functional delivery."
 };

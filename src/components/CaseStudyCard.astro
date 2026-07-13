@@ -3,19 +3,17 @@ import { withBase } from "@lib/paths";
 
 interface Props {
   title: string;
-  eyebrow: string;
   summary: string;
   proofPoints: string[];
   href: string;
   featured?: boolean;
 }
 
-const { title, eyebrow, summary, proofPoints, href, featured = false } = Astro.props;
+const { title, summary, proofPoints, href, featured = false } = Astro.props;
 ---
 
 <article class={featured ? "case-card panel pad featured" : "case-card panel pad"}>
   <div class="stack">
-    <p class="eyebrow">{eyebrow}</p>
     <h3>{title}</h3>
     <p>{summary}</p>
   </div>

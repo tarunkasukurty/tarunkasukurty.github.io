@@ -217,7 +217,7 @@ p {
 
 .list li {
   position: relative;
-  padding-left: 18px;
+  padding-left: 22px;
   color: var(--muted);
 }
 
@@ -225,7 +225,7 @@ p {
   position: absolute;
   left: 0;
   color: var(--accent);
-  content: "/";
+  content: "→";
   font-weight: 800;
 }
 

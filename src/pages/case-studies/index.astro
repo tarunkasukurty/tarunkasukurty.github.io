@@ -14,8 +14,8 @@ const studies = (await getCollection("case-studies")).sort((a, b) => a.data.orde
         <p class="eyebrow">Case studies</p>
         <h1>Delivery proof from a complex platform engagement</h1>
         <p class="lead">
-          One flagship engagement and two focused deep dives covering stabilization, incident/RCA
-          follow-through, delivery process, handover, and stakeholder clarity.
+          Three case studies covering platform stabilization, incident/RCA follow-through,
+          delivery process, handover, and stakeholder clarity.
         </p>
       </div>
       <div class="grid three">
@@ -23,7 +23,6 @@ const studies = (await getCollection("case-studies")).sort((a, b) => a.data.orde
           studies.map((study) => (
             <CaseStudyCard
               title={study.data.title}
-              eyebrow={study.data.eyebrow}
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}

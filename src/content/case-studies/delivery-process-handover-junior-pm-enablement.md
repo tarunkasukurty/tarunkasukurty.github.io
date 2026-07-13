@@ -1,6 +1,5 @@
 ---
 title: "Delivery Process, Handover & Junior PM Enablement"
-eyebrow: "Engagement deep dive"
 summary: "Shows how documentation, tracker hygiene, handover patterns, and junior PM enablement helped keep a high-volume delivery environment consistent."
 intro: "This case study shows how PM operating systems supported more consistent day-to-day delivery: clearer tracker hygiene, handover notes, recurring review patterns, and support for junior PMs during defined periods."
 order: 3
