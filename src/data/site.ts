@@ -1,8 +1,8 @@
 export const siteMeta = {
   name: "Tarun Trilochan Kasukurty",
-  title: "Remote Technical / Delivery PM",
+  title: "Technical Project Manager",
   description:
-    "Remote Technical / Delivery Project Manager for complex software products and platforms, focused on release discipline, stakeholder clarity, documentation, and incident/RCA follow-through.",
+    "Remote-first Technical Project Manager focused on enterprise implementations, ERP and API integration coordination, complex software delivery, and product ownership.",
   email: "tarunkasukurty@gmail.com",
   emailHref: "mailto:tarunkasukurty@gmail.com",
   resumeHref: "/resume/Tarun_Kasukurty_Project_Manager_Resume.pdf"
@@ -17,19 +17,19 @@ export const navItems = [
 
 export const proofCards = [
   {
-    value: "~25 months",
-    label: "Primary PM on one platform engagement",
-    detail: "Coordinated an integration-heavy hospitality platform through delivery, rollout, and stabilization."
+    value: "4+ years",
+    label: "Client-facing technology roles",
+    detail: "Experience across IT solutions consulting, SaaS delivery, and enterprise implementation."
   },
   {
-    value: "240+",
-    label: "Hotel properties supported",
-    detail: "Supported delivery scale across hotel properties in multiple regions."
+    value: "2+ years",
+    label: "Direct project and product ownership",
+    detail: "Owned delivery priorities, backlog decisions, and release readiness for a hospitality SaaS platform."
   },
   {
     value: "5+ surfaces",
     label: "Release surfaces coordinated",
-    detail: "Managed visibility across web, mobile, dashboard, integrations, and regional rollout surfaces."
+    detail: "Historical hospitality SaaS delivery across web, mobile, dashboard, integrations, and regional rollout surfaces."
   }
 ];
 
@@ -49,16 +49,15 @@ export const ownership = {
 };
 
 export const homepage = {
-  heroHeadline: "Technical Delivery PM for complex software products and platforms",
+  heroHeadline: "Technical Project Manager",
+  heroSubtitle: "Program Delivery & Product Ownership",
   subheadline:
-    "I bring structure, stakeholder clarity, release discipline, documentation, and incident/RCA follow-through to complex cross-functional delivery."
+    "I manage concurrent enterprise implementations and complex software delivery, coordinating requirements, ERP and API integrations, stakeholder decisions, and readiness. My background includes direct product ownership for a SaaS platform."
 };
 
 export const roleFit = [
-  "Remote Project Manager",
-  "Technical Project Manager",
+  "Remote Technical Project Manager",
+  "Enterprise Implementation PM",
   "Delivery Project Manager",
-  "Product Operations PM",
-  "Implementation Project Manager",
-  "Release / Delivery Coordinator"
+  "Delivery-focused Product Owner"
 ];

@@ -8,6 +8,7 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
   <div class="container hero-grid">
     <div class="hero-copy stack">
       <h1>{homepage.heroHeadline}</h1>
+      <p class="hero-subtitle">{homepage.heroSubtitle}</p>
       <p class="lead">{homepage.subheadline}</p>
       <div class="button-row">
         <a class="button primary" href={withBase("/case-studies/")}>View case studies</a>
@@ -72,6 +73,12 @@ import DeliveryOperatingSystem from "@components/DeliveryOperatingSystem.astro";
   .hero-copy,
   .hero-support {
     grid-column: 1;
+  }
+
+  .hero-subtitle {
+    color: var(--accent);
+    font-size: 1.2rem;
+    font-weight: 750;
   }
 
   .hero-portrait {

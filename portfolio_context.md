@@ -6,7 +6,7 @@ Tarun Trilochan Kasukurty
 
 ## Primary Positioning
 
-Remote Technical / Delivery Project Manager
+Technical Project Manager | Program Delivery & Product Ownership (remote-first)
 
 ## Core Positioning
 
@@ -14,11 +14,11 @@ I help teams deliver and stabilize complex software products and platforms by br
 
 ## Current Role
 
-Project Manager / Product Owner at a delivery agency. Public copy must sanitize employer/client names unless explicitly approved.
+Technical Project Manager since October 2026. Current work covers concurrent enterprise implementations, requirements workshops, ERP/API integration coordination, stakeholder alignment, risk management, and readiness planning. The implementations are ongoing. Public website copy uses role titles and dates and omits employer/client identifiers.
 
 ## Years Of Experience
 
-4+ years in IT
+4+ years in client-facing technology roles, including 2+ years of direct project and product ownership.
 
 ## Target Roles
 
@@ -153,7 +153,7 @@ The portfolio must clearly separate real work experience from optional AI/proces
 ## Final Site Map
 
 1. Home: positioning, proof snapshot, case-study cards, delivery operating style, contact/resume links.
-2. Case Studies: three recruiter-readable case studies with ownership boundaries.
+2. Case Studies: four recruiter-readable case studies with ownership boundaries, including ongoing enterprise implementation and integration readiness.
 3. Hospitality SaaS Platform Stabilization: flagship case study.
 4. Incident / RCA / Payment Reliability Coordination: focused case study.
 5. Delivery Process, Handover & Junior PM Enablement: focused case study.
@@ -165,10 +165,10 @@ The portfolio must clearly separate real work experience from optional AI/proces
 
 The homepage should immediately communicate:
 
-- Target lane: Remote Technical / Delivery Project Manager.
+- Target lane: Technical Project Manager | Program Delivery & Product Ownership, with remote-first role fit.
 - One-line value: stabilizes complex software product and platform delivery through structure, release discipline, incident follow-through, documentation, and stakeholder clarity.
-- Proof snapshot: ~25 months primary PM, 240+ hotel properties, 7 payment gateways, 6 POS integrations, 5+ deployment surfaces, ~10 engineers at peak, 2 junior PMs supported, 300+ tracked delivery items.
-- Case-study cards: platform stabilization, incident/RCA/payment reliability, delivery process/handover.
+- Proof snapshot: 4+ years client-facing technology experience, 2+ years direct project and product ownership, and 5+ historical release surfaces coordinated. Label hospitality metrics separately from current work.
+- Case-study cards: platform stabilization, incident/RCA/payment reliability, delivery process/handover, and ongoing enterprise implementation readiness.
 - Ownership boundary: Tarun coordinated delivery and PM operating rhythm; engineers owned code, architecture, infrastructure, deployments, and technical fixes.
 - AI/automation note: secondary process improvement only, not the portfolio identity.
 

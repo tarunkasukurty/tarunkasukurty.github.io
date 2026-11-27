@@ -11,6 +11,7 @@ const caseStudies = defineCollection({
     intro: z.string(),
     order: z.number(),
     featured: z.boolean().default(false),
+    ongoing: z.boolean().default(false),
     proofPoints: stringList,
     context: stringList,
     problem: stringList,

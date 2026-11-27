@@ -13,19 +13,19 @@ const studies = (await getCollection("case-studies"))
   .filter((study) => study.data.featured);
 ---
 
-<Layout title="Remote Technical / Delivery Project Manager">
+<Layout>
   <Hero />
 
   <section class="section compact">
     <div class="container stack">
       <div class="section-heading">
-        <h2>Delivery at platform scale</h2>
+        <h2>Career and delivery experience</h2>
         <p>
-          Delivery coordination across hotel properties, payment flows, integrations, releases,
-          incidents, documentation, and handover.
+          From client-facing solutions work to SaaS product ownership and ongoing enterprise delivery.
         </p>
       </div>
       <ProofCards />
+      <p>Additional delivery scope from the hospitality SaaS engagement</p>
       <div class="meta-row">
         {operatingProof.map((item) => <span class="pill">{item}</span>)}
       </div>
@@ -35,13 +35,13 @@ const studies = (await getCollection("case-studies"))
   <section class="section">
     <div class="container">
       <div class="section-heading">
-        <h2>Three case studies, three delivery lenses</h2>
+        <h2>Four case studies across enterprise and SaaS delivery</h2>
         <p>
-          Start with platform stabilization, then inspect incident/RCA coordination and delivery
-          process and handover for a closer view of execution.
+          See how I approach ongoing implementation readiness, then explore past work in platform
+          stabilization, incident follow-through, and delivery handover.
         </p>
       </div>
-      <div class="grid three">
+      <div class="grid two">
         {
           studies.map((study) => (
             <CaseStudyCard
@@ -49,7 +49,6 @@ const studies = (await getCollection("case-studies"))
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}
-              featured={study.data.order === 1}
             />
           ))
         }

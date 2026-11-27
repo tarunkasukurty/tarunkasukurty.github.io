@@ -7,7 +7,7 @@ import { withBase } from "@lib/paths";
   <div class="container footer-inner">
     <div>
       <strong>{siteMeta.name}</strong>
-      <p>Technical Delivery PM</p>
+      <p>{siteMeta.title}</p>
     </div>
     <nav aria-label="Footer navigation">
       {navItems.map((item) => <a href={withBase(item.href)}>{item.label}</a>)}

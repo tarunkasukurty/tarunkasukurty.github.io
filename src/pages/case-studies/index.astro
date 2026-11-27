@@ -7,18 +7,17 @@ import { caseStudyHref } from "@lib/paths";
 const studies = (await getCollection("case-studies")).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<Layout title="Case Studies">
+<Layout title="Case Studies" description="Four case studies covering ongoing enterprise implementation and past SaaS stabilization, incident follow-through, and delivery handover.">
   <section class="section">
     <div class="container stack">
       <div class="section-heading">
-        <p class="eyebrow">Case studies</p>
-        <h1>Delivery proof from a complex platform engagement</h1>
+        <h1>Enterprise implementation and SaaS delivery</h1>
         <p class="lead">
-          Three case studies covering platform stabilization, incident/RCA follow-through,
-          delivery process, handover, and stakeholder clarity.
+          Four case studies covering ongoing enterprise implementation and past work in platform
+          stabilization, incident follow-through, and delivery handover.
         </p>
       </div>
-      <div class="grid three">
+      <div class="grid two">
         {
           studies.map((study) => (
             <CaseStudyCard
@@ -26,7 +25,6 @@ const studies = (await getCollection("case-studies")).sort((a, b) => a.data.orde
               summary={study.data.summary}
               proofPoints={study.data.proofPoints}
               href={caseStudyHref(study.id)}
-              featured={study.data.order === 1}
             />
           ))
         }
