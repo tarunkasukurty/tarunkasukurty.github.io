@@ -1,34 +1,34 @@
 ---
 title: "Enterprise Implementation & Integration Readiness"
-summary: "How I manage requirements, ERP/API integration coordination, and readiness planning across ongoing enterprise implementations."
-intro: "This case study describes my current delivery responsibilities and working approach across concurrent enterprise implementations."
-order: 4
+summary: "How I turn a sales handover into a delivery plan for ongoing enterprise implementations."
+intro: "The work starts by establishing what was committed, what needs clarification, and who can make each decision. That gives business and technical teams a shared basis for planning."
+order: 0
 featured: true
 ongoing: true
 proofPoints:
-  - "Ongoing enterprise implementations"
-  - "Requirements workshops and scope governance"
-  - "ERP/API integration coordination and readiness planning"
+  - "Sales-to-delivery handover"
+  - "ERP/API dependency tracking"
+  - "SIT, UAT, and go-live readiness planning"
 context:
-  - "Concurrent implementations require business and technical stakeholders to agree on requirements and readiness criteria."
+  - "Concurrent implementations each need a clear scope, decision owners, and a readiness plan."
 problem:
-  - "Requirements, decisions, and integration dependencies need clear owners before teams can plan testing and rollout."
+  - "Requirements and integration prerequisites can change during discovery. Test plans depend on knowing which decisions and dependencies are still open."
 myRole:
-  - "I manage delivery planning, facilitate requirements workshops, align stakeholders, and track scope, decisions, and dependencies."
+  - "I own delivery planning, scope governance, escalation, and stakeholder communication."
 engineersOwned:
   - "Technical teams own implementation, configuration, and technical fixes."
 constraints:
-  - "Readiness planning depends on confirmed requirements, validated prerequisites, and input from the teams responsible for implementation."
+  - "Technical owners validate integration prerequisites and effort before the delivery plan can rely on them."
 actions:
-  - "Facilitate requirements workshops and capture scope decisions, open questions, and follow-up owners."
-  - "Coordinate ERP/API requirements discussions with technical and business stakeholders."
-  - "Maintain milestone plans, risk and dependency tracking, and stakeholder updates."
+  - "Review commitments, assumptions, and open questions at sales-to-delivery handover. Use those inputs to set workshop priorities."
+  - "Use requirements workshops to log scope decisions, acceptance criteria, and unresolved questions. Route scope changes to the relevant decision owner before updating the plan."
+  - "Track ERP/API prerequisites such as requirements, environment access, and test data. Agree with technical leads on who owns validation, configuration, and issue resolution."
 process:
-  - "Review requirements and decisions with the relevant owners."
-  - "Use delivery reviews to clarify dependencies, next actions, and readiness criteria for testing and eventual rollout."
+  - "Report each material risk with its milestone impact, owner, and next decision. Escalate decisions that threaten delivery dates or test readiness."
+  - "Plan entry and exit criteria for system integration testing (SIT) and user acceptance testing (UAT), and agree what evidence and approvals would be needed for an eventual go-live decision."
 outcomes:
-  - "The implementations are ongoing. The current focus is requirements alignment, integration readiness, and planning for testing and release."
+  - "Implementations are ongoing, with testing and go-live readiness still in planning."
 shows:
-  - "How I structure concurrent implementation work and keep stakeholders aligned on scope, decisions, and readiness."
+  - "How I connect handover commitments to decisions and readiness criteria that delivery teams can use."
 safetyNote: "I own PM delivery planning, requirements governance, stakeholder communication, and readiness coordination. Technical teams own solution design, ERP configuration, code, infrastructure, and technical fixes."
 ---

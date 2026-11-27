@@ -1,5 +1,5 @@
 ---
-import { navItems, siteMeta } from "@data/site";
+import { navItems } from "@data/site";
 import { withBase } from "@lib/paths";
 
 interface Props {
@@ -9,10 +9,6 @@ interface Props {
 const { currentPath } = Astro.props;
 const normalizedCurrentPath = currentPath.endsWith("/") ? currentPath : `${currentPath}/`;
 const primaryNavItems = navItems.filter((item) => item.href !== "/contact/");
-const compactNavItems = navItems.map((item) => ({
-  ...item,
-  label: item.href === "/case-studies/" ? "Work" : item.label
-}));
 const contactItem = navItems.find((item) => item.href === "/contact/") ?? {
   label: "Contact",
   href: "/contact/"
@@ -51,27 +47,10 @@ const isActive = (href: string) => {
       >
         {contactItem.label}
       </a>
-      <a
-        class="header-resume"
-        href={withBase(siteMeta.resumeHref)}
-        download
-      >
-        <span>Resume</span>
-        <svg
-          class="download-icon"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-          focusable="false"
-        >
-          <path d="M12 4v10" />
-          <path d="m8 10 4 4 4-4" />
-          <path d="M5 19h14" />
-        </svg>
-      </a>
     </div>
     <nav class="compact-nav" aria-label="Primary navigation">
       {
-        compactNavItems.map((item) => (
+        navItems.map((item) => (
           <a
             class={isActive(item.href) ? "active" : ""}
             href={withBase(item.href)}
@@ -81,23 +60,6 @@ const isActive = (href: string) => {
           </a>
         ))
       }
-      <a
-        class="compact-resume"
-        href={withBase(siteMeta.resumeHref)}
-        download
-      >
-        <span>Resume</span>
-        <svg
-          class="download-icon"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-          focusable="false"
-        >
-          <path d="M12 4v10" />
-          <path d="m8 10 4 4 4-4" />
-          <path d="M5 19h14" />
-        </svg>
-      </a>
     </nav>
   </div>
 </header>
@@ -148,8 +110,7 @@ const isActive = (href: string) => {
     gap: 10px;
   }
 
-  .header-contact,
-  .header-resume {
+  .header-contact {
     display: inline-flex;
     width: 112px;
     min-height: 40px;
@@ -180,29 +141,6 @@ const isActive = (href: string) => {
     background: #1b252f;
     color: var(--text);
     transform: translateY(-1px);
-  }
-
-  .header-resume {
-    gap: 6px;
-    background: var(--accent);
-    color: #06110d;
-  }
-
-  .header-resume:hover,
-  .header-resume:focus-visible {
-    background: #7bdeb6;
-    transform: translateY(-1px);
-  }
-
-  .download-icon {
-    width: 18px;
-    height: 18px;
-    flex: 0 0 18px;
-    fill: none;
-    stroke: currentColor;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 1.8;
   }
 
   .compact-nav {
@@ -243,7 +181,7 @@ const isActive = (href: string) => {
       white-space: nowrap;
     }
 
-    .compact-nav a:not(.compact-resume)::after {
+    .compact-nav a::after {
       position: absolute;
       right: 8px;
       bottom: 4px;
@@ -254,41 +192,19 @@ const isActive = (href: string) => {
       content: "";
     }
 
-    .compact-nav a:not(.compact-resume):hover,
-    .compact-nav a:not(.compact-resume):focus-visible,
-    .compact-nav a:not(.compact-resume).active {
+    .compact-nav a:hover,
+    .compact-nav a:focus-visible {
       color: var(--text);
     }
 
-    .compact-nav a:not(.compact-resume).active {
+    .compact-nav a.active {
       color: var(--accent);
     }
 
-    .compact-nav a:not(.compact-resume).active::after {
+    .compact-nav a.active::after {
       background: var(--accent);
     }
 
-    .compact-nav a.compact-resume {
-      gap: 6px;
-      border: 1px solid transparent;
-      padding-right: 12px;
-      padding-left: 12px;
-      background: var(--accent);
-      box-shadow: 0 4px 14px rgba(102, 208, 164, 0.16);
-      color: #06110d;
-      font-weight: 850;
-    }
-
-    .compact-resume .download-icon {
-      width: 16px;
-      height: 16px;
-      flex-basis: 16px;
-    }
-
-    .compact-nav a.compact-resume:hover,
-    .compact-nav a.compact-resume:focus-visible {
-      background: #7bdeb6;
-    }
   }
 
   @media (max-width: 480px) {
@@ -305,17 +221,13 @@ const isActive = (href: string) => {
       min-height: 44px;
       padding-right: 4px;
       padding-left: 4px;
-      font-size: 0.68rem;
+      font-size: 0.78rem;
     }
 
-    .compact-nav a:not(.compact-resume)::after {
+    .compact-nav a::after {
       right: 4px;
       left: 4px;
     }
 
-    .compact-nav a.compact-resume {
-      padding-right: 8px;
-      padding-left: 8px;
-    }
   }
 </style>

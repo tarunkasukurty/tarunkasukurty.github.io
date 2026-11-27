@@ -41,6 +41,24 @@ export const operatingProof = [
   "300+ deployment items tracked"
 ];
 
+export const deliveryEvidence = [
+  {
+    value: "Ongoing",
+    label: "Current enterprise implementations",
+    detail: "Managing concurrent implementations through requirements governance, ERP/API dependency coordination, and readiness planning."
+  },
+  {
+    value: "240+",
+    label: "Hotel properties historically supported",
+    detail: "Past delivery scope for a multi-tenant hospitality SaaS platform."
+  },
+  {
+    value: "~25 months",
+    label: "Primary accountable PM on the hospitality engagement",
+    detail: "Past ownership of delivery planning, release readiness, and stakeholder follow-through."
+  }
+];
+
 export const ownership = {
   tarun:
     "Delivery coordination, sequencing, tracking, stakeholder communication, release governance, incident/RCA follow-through, documentation, handover support, and PM operating rhythm.",

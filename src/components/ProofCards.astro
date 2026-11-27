@@ -1,10 +1,10 @@
 ---
-import { proofCards } from "@data/site";
+import { deliveryEvidence } from "@data/site";
 ---
 
 <div class="grid three">
   {
-    proofCards.map((card) => (
+    deliveryEvidence.map((card) => (
       <article class="proof-card panel pad">
         <p class="value">{card.value}</p>
         <h3>{card.label}</h3>
